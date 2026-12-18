@@ -1,0 +1,65 @@
+{"id": "A01-fixed", "group": "public-fixed", "ok": false, "witness": [-1, 1, "vertex", [9062529, 854250, 5600394, 5549940], ["open", "-1/4", "-1/19"]], "charts_checked": 35, "sign_cells": 318, "max_degree": 6, "match": true}
+{"id": "A01-near", "group": "public-near", "ok": false, "witness": [-1, 1, "vertex", [9062529, 854250, 5600394, 5549940], ["open", "1/56", "1/24"]], "charts_checked": 35, "sign_cells": 320, "max_degree": 6, "match": true}
+{"id": "A01-bridge", "group": "diagnostic-bridge", "ok": true, "witness": null, "charts_checked": 56, "sign_cells": 480, "max_degree": 6, "match": true}
+{"id": "A02-fixed", "group": "public-fixed", "ok": true, "witness": null, "charts_checked": 56, "sign_cells": 464, "max_degree": 6, "match": true}
+{"id": "A03-fixed", "group": "public-fixed", "ok": true, "witness": null, "charts_checked": 56, "sign_cells": 476, "max_degree": 6, "match": true}
+{"id": "A04-fixed", "group": "public-fixed", "ok": false, "witness": [-1, 1, "vertex", [8938467, 1000980, 5680314, 5629140], ["open", "-1/6", "-1/22"]], "charts_checked": 35, "sign_cells": 426, "max_degree": 6, "match": true}
+{"id": "A05-fixed", "group": "public-fixed", "ok": true, "witness": null, "charts_checked": 56, "sign_cells": 464, "max_degree": 6, "match": true}
+{"id": "A05-near", "group": "public-near", "ok": true, "witness": null, "charts_checked": 56, "sign_cells": 464, "max_degree": 6, "match": true}
+{"id": "A06-fixed", "group": "public-fixed", "ok": true, "witness": null, "charts_checked": 56, "sign_cells": 572, "max_degree": 6, "match": true}
+{"id": "A07-fixed", "group": "public-fixed", "ok": false, "witness": [-1, 1, "vertex", [9105445, 1104450, 5302692, 5254920], ["open", "-1/2", "-1/24"]], "charts_checked": 29, "sign_cells": 260, "max_degree": 6, "match": true}
+{"id": "A08-fixed", "group": "public-fixed", "ok": true, "witness": null, "charts_checked": 56, "sign_cells": 604, "max_degree": 6, "match": true}
+{"id": "A09-fixed", "group": "public-fixed", "ok": true, "witness": null, "charts_checked": 56, "sign_cells": 596, "max_degree": 6, "match": true}
+{"id": "A09-near", "group": "public-near", "ok": true, "witness": null, "charts_checked": 56, "sign_cells": 592, "max_degree": 6, "match": true}
+{"id": "A10-fixed", "group": "public-fixed", "ok": false, "witness": [-1, 1, "vertex", [4392195, 650235, 2853144, 2827440], ["open", "-1/4", "-1/29"]], "charts_checked": 35, "sign_cells": 462, "max_degree": 6, "match": true}
+{"id": "A11-fixed", "group": "public-fixed", "ok": false, "witness": [-1, 1, "vertex", [4486242, 656265, 2701296, 2676960], ["open", "-1/6", "-1/14"]], "charts_checked": 35, "sign_cells": 374, "max_degree": 6, "match": true}
+{"id": "A12-fixed", "group": "public-fixed", "ok": true, "witness": null, "charts_checked": 56, "sign_cells": 604, "max_degree": 6, "match": true}
+{"id": "A13-fixed", "group": "public-fixed", "ok": false, "witness": [-1, 1, "vertex", [1777111, 275814, 1094904, 1085040], ["open", "-1/3", "-1/30"]], "charts_checked": 29, "sign_cells": 404, "max_degree": 6, "match": true}
+{"id": "A13-near", "group": "public-near", "ok": true, "witness": null, "charts_checked": 56, "sign_cells": 592, "max_degree": 6, "match": true}
+{"id": "A14-fixed", "group": "public-fixed", "ok": true, "witness": null, "charts_checked": 56, "sign_cells": 628, "max_degree": 6, "match": true}
+{"id": "A15-fixed", "group": "public-fixed", "ok": true, "witness": null, "charts_checked": 56, "sign_cells": 604, "max_degree": 6, "match": true}
+{"id": "A16-fixed", "group": "public-fixed", "ok": false, "witness": [-1, 1, "vertex", [8877559, 1506430, 5414580, 5365800], ["open", "-1/3", "-1/33"]], "charts_checked": 29, "sign_cells": 408, "max_degree": 6, "match": true}
+{"id": "A17-fixed", "group": "public-fixed", "ok": true, "witness": null, "charts_checked": 56, "sign_cells": 628, "max_degree": 6, "match": true}
+{"id": "A17-near", "group": "public-near", "ok": false, "witness": [-1, 1, "vertex", [4326162, 795960, 2864133, 2838330], ["open", "1/57", "2/57"]], "charts_checked": 35, "sign_cells": 464, "max_degree": 6, "match": true}
+{"id": "A18-fixed", "group": "public-fixed", "ok": true, "witness": null, "charts_checked": 56, "sign_cells": 608, "max_degree": 6, "match": true}
+{"id": "A19-fixed", "group": "public-fixed", "ok": false, "witness": [-1, 1, "vertex", [8753621, 1693490, 5508486, 5458860], ["open", "-1/3", "-1/37"]], "charts_checked": 29, "sign_cells": 432, "max_degree": 6, "match": true}
+{"id": "A19-bridge", "group": "diagnostic-bridge", "ok": true, "witness": null, "charts_checked": 56, "sign_cells": 620, "max_degree": 6, "match": true}
+{"id": "A20-fixed", "group": "public-fixed", "ok": true, "witness": null, "charts_checked": 56, "sign_cells": 632, "max_degree": 6, "match": true}
+{"id": "A21-fixed", "group": "public-fixed", "ok": true, "witness": null, "charts_checked": 56, "sign_cells": 628, "max_degree": 6, "match": true}
+{"id": "A21-near", "group": "public-near", "ok": true, "witness": null, "charts_checked": 56, "sign_cells": 628, "max_degree": 6, "match": true}
+{"id": "A22-fixed", "group": "public-fixed", "ok": false, "witness": [-1, 1, "vertex", [4251873, 930630, 2896101, 2870010], ["open", "-1/6", "-1/40"]], "charts_checked": 31, "sign_cells": 428, "max_degree": 6, "match": true}
+{"id": "A23-fixed", "group": "public-fixed", "ok": false, "witness": [-1, 1, "vertex", [4383807, 909525, 2723274, 2698740], ["open", "-1/4", "-1/19"]], "charts_checked": 31, "sign_cells": 446, "max_degree": 6, "match": true}
+{"id": "A24-fixed", "group": "public-fixed", "ok": true, "witness": null, "charts_checked": 56, "sign_cells": 632, "max_degree": 6, "match": true}
+{"id": "A25-fixed", "group": "public-fixed", "ok": false, "witness": [-1, 1, "vertex", [4321838, 959180, 2788209, 2763090], ["open", "-1/4", "-1/41"]], "charts_checked": 29, "sign_cells": 440, "max_degree": 6, "match": true}
+{"id": "A25-near", "group": "public-near", "ok": true, "witness": null, "charts_checked": 56, "sign_cells": 632, "max_degree": 6, "match": true}
+{"id": "A26-fixed", "group": "public-fixed", "ok": true, "witness": null, "charts_checked": 56, "sign_cells": 632, "max_degree": 6, "match": true}
+{"id": "A27-fixed", "group": "public-fixed", "ok": true, "witness": null, "charts_checked": 56, "sign_cells": 628, "max_degree": 6, "match": true}
+{"id": "A28-fixed", "group": "public-fixed", "ok": false, "witness": [-1, 1, "vertex", [8477759, 2118540, 5736258, 5684580], ["open", "-1/3", "-1/45"]], "charts_checked": 31, "sign_cells": 446, "max_degree": 6, "match": true}
+{"id": "A29-fixed", "group": "public-fixed", "ok": false, "witness": [-1, 1, "vertex", [4273862, 1102485, 2811186, 2785860], ["open", "-1/8", "-1/23"]], "charts_checked": 31, "sign_cells": 450, "max_degree": 6, "match": true}
+{"id": "A29-near", "group": "public-near", "ok": true, "witness": null, "charts_checked": 56, "sign_cells": 632, "max_degree": 6, "match": true}
+{"id": "A30-fixed", "group": "public-fixed", "ok": true, "witness": null, "charts_checked": 56, "sign_cells": 632, "max_degree": 6, "match": true}
+{"id": "A31-fixed", "group": "public-fixed", "ok": false, "witness": [-1, 1, "vertex", [2128935, 588045, 1406592, 1393920], ["open", "-1/3", "-1/49"]], "charts_checked": 29, "sign_cells": 440, "max_degree": 6, "match": true}
+{"id": "A32-fixed", "group": "public-fixed", "ok": true, "witness": null, "charts_checked": 56, "sign_cells": 632, "max_degree": 6, "match": true}
+{"id": "A33-fixed", "group": "public-fixed", "ok": true, "witness": null, "charts_checked": 56, "sign_cells": 632, "max_degree": 6, "match": true}
+{"id": "A33-near", "group": "public-near", "ok": false, "witness": [-1, 1, "vertex", [4174086, 1272330, 2898099, 2871990], ["open", "1/124", "2/119"]], "charts_checked": 35, "sign_cells": 448, "max_degree": 6, "match": true}
+{"id": "A34-fixed", "group": "public-fixed", "ok": false, "witness": [1, 1, "vertex", [4208103, 1293500, 2856141, 2887590], ["open", "1/14", "1/6"]], "charts_checked": 6, "sign_cells": 53, "max_degree": 6, "match": true}
+{"id": "A35-fixed", "group": "public-fixed", "ok": false, "witness": [-1, 1, "vertex", [8369813, 2677320, 5746248, 5694480], ["open", "-1/6", "-1/27"]], "charts_checked": 31, "sign_cells": 430, "max_degree": 6, "match": true}
+{"id": "A35-bridge", "group": "diagnostic-bridge", "ok": true, "witness": null, "charts_checked": 56, "sign_cells": 632, "max_degree": 6, "match": true}
+{"id": "S1-fixed", "group": "public-fixed", "ok": true, "witness": null, "charts_checked": 56, "sign_cells": 632, "max_degree": 6, "match": true}
+{"id": "S1-near", "group": "public-near", "ok": true, "witness": null, "charts_checked": 56, "sign_cells": 632, "max_degree": 6, "match": true}
+{"id": "S1-bridge", "group": "diagnostic-bridge", "ok": true, "witness": null, "charts_checked": 56, "sign_cells": 632, "max_degree": 6, "match": true}
+{"id": "S2-fixed", "group": "public-fixed", "ok": false, "witness": [1, 1, "vertex", [3998, 995, 3996, 3030], ["open", "-1/4", "1/77"]], "charts_checked": 2, "sign_cells": 9, "max_degree": 6, "match": true}
+{"id": "S2-near", "group": "public-near", "ok": true, "witness": null, "charts_checked": 56, "sign_cells": 536, "max_degree": 6, "match": true}
+{"id": "S3-fixed", "group": "public-fixed", "ok": true, "witness": null, "charts_checked": 56, "sign_cells": 444, "max_degree": 6, "match": true}
+{"id": "S3-near", "group": "public-near", "ok": true, "witness": null, "charts_checked": 56, "sign_cells": 444, "max_degree": 6, "match": true}
+{"id": "D1-fixed", "group": "public-fixed", "ok": true, "witness": null, "charts_checked": 56, "sign_cells": 708, "max_degree": 6, "match": true}
+{"id": "D1-near", "group": "public-near", "ok": false, "witness": [1, -1, "vertex", [189905, 60300, 208208, 118800], ["open", "1/25", "1/21"]], "charts_checked": 11, "sign_cells": 98, "max_degree": 6, "match": true}
+{"id": "D1-bridge", "group": "diagnostic-bridge", "ok": true, "witness": null, "charts_checked": 56, "sign_cells": 704, "max_degree": 6, "match": true}
+{"id": "stress-0-0894-near", "group": "stress", "ok": false, "witness": [1, -1, "vertex", [99451004, 3701218, 116863448, 23788675], ["open", "1/37", "1/34"]], "charts_checked": 11, "sign_cells": 34, "max_degree": 6, "match": true}
+{"id": "stress-1-0750-near", "group": "stress", "ok": true, "witness": null, "charts_checked": 56, "sign_cells": 332, "max_degree": 6, "match": true}
+{"id": "stress-2-0665-near", "group": "stress", "ok": true, "witness": null, "charts_checked": 56, "sign_cells": 476, "max_degree": 6, "match": true}
+{"id": "stress-3-0560-near", "group": "stress", "ok": true, "witness": null, "charts_checked": 56, "sign_cells": 496, "max_degree": 6, "match": true}
+{"id": "stress-3-0639-near", "group": "stress", "ok": false, "witness": [1, -1, "vertex", [99940322, 22076959, 109647510, 31798151], ["open", "-1/10241", "1/4097"]], "charts_checked": 11, "sign_cells": 72, "max_degree": 6, "match": true}
+{"id": "V6-below-vertices", "group": "counterexample", "ok": false, "witness": [1, -1, "vertex", [1000000000000, 1, 984160000000, 177250000000], ["root", "-1", "-1"]], "charts_checked": 9, "sign_cells": 25, "max_degree": 6, "match": true}
+{"id": "V6-edge-only-violation", "group": "counterexample", "ok": false, "witness": [1, -1, "rocker", [1000000000000, 1], ["root", "-1", "-1"]], "charts_checked": 25, "sign_cells": 153, "max_degree": 6, "match": true}
+{"id": "V6-above-edge", "group": "counterexample", "ok": true, "witness": null, "charts_checked": 56, "sign_cells": 328, "max_degree": 6, "match": true}

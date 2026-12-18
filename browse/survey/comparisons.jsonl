@@ -1,0 +1,108 @@
+{"id": "G001", "margin": 0, "whole": {"status": "REJECT", "visited": 0, "ns": 3850400}, "reduced": {"status": "REJECT", "visited": 0, "ns": 4815200}}
+{"id": "G007", "margin": 0, "reduced": {"status": "REJECT", "visited": 0, "ns": 14863300}, "whole": {"status": "REJECT", "visited": 0, "ns": 10692400}}
+{"id": "G013", "margin": 0, "whole": {"status": "REJECT", "visited": 0, "ns": 11611700}, "reduced": {"status": "REJECT", "visited": 0, "ns": 16463300}}
+{"id": "G019", "margin": 1, "reduced": {"status": "PASS", "visited": 84, "ns": 192403400}, "whole": {"status": "PASS", "visited": 54, "ns": 78100200}}
+{"id": "G025", "margin": 1, "whole": {"status": "PASS", "visited": 40, "ns": 58456700}, "reduced": {"status": "PASS", "visited": 60, "ns": 139547900}}
+{"id": "G031", "margin": 1, "reduced": {"status": "PASS", "visited": 76, "ns": 204647600}, "whole": {"status": "PASS", "visited": 58, "ns": 88026400}}
+{"id": "G037", "margin": 2, "whole": {"status": "REJECT", "visited": 0, "ns": 11700100}, "reduced": {"status": "REJECT", "visited": 0, "ns": 16432900}}
+{"id": "G043", "margin": 2, "reduced": {"status": "PASS", "visited": 68, "ns": 149357900}, "whole": {"status": "PASS", "visited": 52, "ns": 75054100}}
+{"id": "G049", "margin": 2, "whole": {"status": "PASS", "visited": 10, "ns": 28094200}, "reduced": {"status": "PASS", "visited": 46, "ns": 134038700}}
+{"id": "G055", "margin": 0, "reduced": {"status": "REJECT", "visited": 0, "ns": 1205100}, "whole": {"status": "REJECT", "visited": 0, "ns": 959000}}
+{"id": "G061", "margin": 0, "whole": {"status": "PASS", "visited": 44, "ns": 56071000}, "reduced": {"status": "PASS", "visited": 72, "ns": 159049000}}
+{"id": "G067", "margin": 0, "reduced": {"status": "REJECT", "visited": 0, "ns": 15936600}, "whole": {"status": "REJECT", "visited": 0, "ns": 11410800}}
+{"id": "G073", "margin": 1, "whole": {"status": "REJECT", "visited": 0, "ns": 5458500}, "reduced": {"status": "REJECT", "visited": 0, "ns": 7614500}}
+{"id": "G079", "margin": 1, "reduced": {"status": "PASS", "visited": 54, "ns": 135657900}, "whole": {"status": "PASS", "visited": 28, "ns": 42112100}}
+{"id": "G085", "margin": 1, "whole": {"status": "REJECT", "visited": 0, "ns": 11606000}, "reduced": {"status": "REJECT", "visited": 0, "ns": 17006600}}
+{"id": "G091", "margin": 2, "reduced": {"status": "PASS", "visited": 84, "ns": 296307000}, "whole": {"status": "PASS", "visited": 40, "ns": 135610100}}
+{"id": "G097", "margin": 2, "whole": {"status": "PASS", "visited": 18, "ns": 82006100}, "reduced": {"status": "PASS", "visited": 72, "ns": 385398500}}
+{"id": "G103", "margin": 2, "reduced": {"status": "PASS", "visited": 72, "ns": 350304900}, "whole": {"status": "PASS", "visited": 22, "ns": 71028400}}
+{"id": "G109", "margin": 0, "whole": {"status": "REJECT", "visited": 0, "ns": 1209400}, "reduced": {"status": "REJECT", "visited": 0, "ns": 2116400}}
+{"id": "G115", "margin": 0, "reduced": {"status": "REJECT", "visited": 0, "ns": 2577500}, "whole": {"status": "REJECT", "visited": 0, "ns": 2411300}}
+{"id": "G121", "margin": 0, "whole": {"status": "PASS", "visited": 48, "ns": 86759300}, "reduced": {"status": "PASS", "visited": 78, "ns": 256752100}}
+{"id": "G127", "margin": 1, "reduced": {"status": "REJECT", "visited": 0, "ns": 1887600}, "whole": {"status": "REJECT", "visited": 0, "ns": 964200}}
+{"id": "G133", "margin": 1, "whole": {"status": "REJECT", "visited": 0, "ns": 674300}, "reduced": {"status": "REJECT", "visited": 0, "ns": 1619100}}
+{"id": "G139", "margin": 1, "reduced": {"status": "REJECT", "visited": 0, "ns": 1276400}, "whole": {"status": "REJECT", "visited": 0, "ns": 974800}}
+{"id": "G145", "margin": 2, "whole": {"status": "REJECT", "visited": 0, "ns": 1224900}, "reduced": {"status": "REJECT", "visited": 0, "ns": 1862500}}
+{"id": "G151", "margin": 2, "reduced": {"status": "REJECT", "visited": 0, "ns": 1355300}, "whole": {"status": "REJECT", "visited": 0, "ns": 1603400}}
+{"id": "G157", "margin": 2, "whole": {"status": "REJECT", "visited": 0, "ns": 2667700}, "reduced": {"status": "REJECT", "visited": 0, "ns": 3282900}}
+{"id": "G163", "margin": 0, "reduced": {"status": "REJECT", "visited": 0, "ns": 20395500}, "whole": {"status": "REJECT", "visited": 0, "ns": 14406500}}
+{"id": "G169", "margin": 0, "whole": {"status": "PASS", "visited": 68, "ns": 139104600}, "reduced": {"status": "PASS", "visited": 120, "ns": 295479700}}
+{"id": "G175", "margin": 0, "reduced": {"status": "REJECT", "visited": 0, "ns": 14773600}, "whole": {"status": "REJECT", "visited": 0, "ns": 10655200}}
+{"id": "G181", "margin": 1, "whole": {"status": "REJECT", "visited": 0, "ns": 805800}, "reduced": {"status": "REJECT", "visited": 0, "ns": 1169500}}
+{"id": "G187", "margin": 1, "reduced": {"status": "REJECT", "visited": 0, "ns": 16754400}, "whole": {"status": "REJECT", "visited": 0, "ns": 13352700}}
+{"id": "G193", "margin": 1, "whole": {"status": "REJECT", "visited": 0, "ns": 628600}, "reduced": {"status": "REJECT", "visited": 0, "ns": 1294000}}
+{"id": "G199", "margin": 2, "reduced": {"status": "REJECT", "visited": 0, "ns": 1063000}, "whole": {"status": "REJECT", "visited": 0, "ns": 799800}}
+{"id": "G205", "margin": 2, "whole": {"status": "PASS", "visited": 68, "ns": 98147500}, "reduced": {"status": "PASS", "visited": 124, "ns": 584448800}}
+{"id": "G211", "margin": 2, "reduced": {"status": "UNKNOWN", "visited": 128, "ns": 706647300}, "whole": {"status": "PASS", "visited": 108, "ns": 312295400}}
+{"id": "G217", "margin": 0, "whole": {"status": "REJECT", "visited": 0, "ns": 2232600}, "reduced": {"status": "REJECT", "visited": 0, "ns": 3046200}}
+{"id": "G223", "margin": 0, "reduced": {"status": "PASS", "visited": 124, "ns": 595678500}, "whole": {"status": "PASS", "visited": 72, "ns": 178857300}}
+{"id": "G229", "margin": 0, "whole": {"status": "REJECT", "visited": 0, "ns": 23261600}, "reduced": {"status": "REJECT", "visited": 0, "ns": 29009900}}
+{"id": "G235", "margin": 1, "reduced": {"status": "REJECT", "visited": 0, "ns": 3649100}, "whole": {"status": "REJECT", "visited": 0, "ns": 2148800}}
+{"id": "G241", "margin": 1, "whole": {"status": "PASS", "visited": 56, "ns": 120550800}, "reduced": {"status": "PASS", "visited": 128, "ns": 355418600}}
+{"id": "G247", "margin": 1, "reduced": {"status": "UNKNOWN", "visited": 128, "ns": 358824000}, "whole": {"status": "UNKNOWN", "visited": 128, "ns": 227375300}}
+{"id": "G253", "margin": 2, "whole": {"status": "UNKNOWN", "visited": 128, "ns": 465076200}, "reduced": {"status": "UNKNOWN", "visited": 128, "ns": 560188900}}
+{"id": "G259", "margin": 2, "reduced": {"status": "PASS", "visited": 124, "ns": 424517900}, "whole": {"status": "PASS", "visited": 60, "ns": 101633400}}
+{"id": "G265", "margin": 2, "whole": {"status": "PASS", "visited": 54, "ns": 82992100}, "reduced": {"status": "PASS", "visited": 112, "ns": 323133500}}
+{"id": "G271", "margin": 0, "reduced": {"status": "REJECT", "visited": 0, "ns": 1312300}, "whole": {"status": "REJECT", "visited": 0, "ns": 755100}}
+{"id": "G277", "margin": 0, "whole": {"status": "REJECT", "visited": 0, "ns": 646000}, "reduced": {"status": "REJECT", "visited": 0, "ns": 1105600}}
+{"id": "G283", "margin": 0, "reduced": {"status": "REJECT", "visited": 0, "ns": 1014400}, "whole": {"status": "REJECT", "visited": 0, "ns": 867800}}
+{"id": "G289", "margin": 1, "whole": {"status": "REJECT", "visited": 0, "ns": 758000}, "reduced": {"status": "REJECT", "visited": 0, "ns": 1246100}}
+{"id": "G295", "margin": 1, "reduced": {"status": "PASS", "visited": 114, "ns": 254083400}, "whole": {"status": "PASS", "visited": 92, "ns": 187266100}}
+{"id": "G301", "margin": 1, "whole": {"status": "REJECT", "visited": 0, "ns": 1369200}, "reduced": {"status": "REJECT", "visited": 0, "ns": 1242700}}
+{"id": "G307", "margin": 2, "reduced": {"status": "REJECT", "visited": 0, "ns": 1865500}, "whole": {"status": "REJECT", "visited": 0, "ns": 1189200}}
+{"id": "G313", "margin": 2, "whole": {"status": "PASS", "visited": 76, "ns": 101743300}, "reduced": {"status": "PASS", "visited": 94, "ns": 194750700}}
+{"id": "G319", "margin": 2, "reduced": {"status": "PASS", "visited": 96, "ns": 208200500}, "whole": {"status": "PASS", "visited": 76, "ns": 109803400}}
+{"id": "G325", "margin": 0, "whole": {"status": "REJECT", "visited": 0, "ns": 714000}, "reduced": {"status": "REJECT", "visited": 0, "ns": 1005900}}
+{"id": "G331", "margin": 0, "reduced": {"status": "UNKNOWN", "visited": 128, "ns": 311263100}, "whole": {"status": "UNKNOWN", "visited": 128, "ns": 180345900}}
+{"id": "G337", "margin": 0, "whole": {"status": "REJECT", "visited": 0, "ns": 11143500}, "reduced": {"status": "REJECT", "visited": 0, "ns": 15924300}}
+{"id": "G343", "margin": 1, "reduced": {"status": "UNKNOWN", "visited": 128, "ns": 706275800}, "whole": {"status": "UNKNOWN", "visited": 128, "ns": 406168500}}
+{"id": "G349", "margin": 1, "whole": {"status": "REJECT", "visited": 0, "ns": 1786100}, "reduced": {"status": "REJECT", "visited": 0, "ns": 2175800}}
+{"id": "G355", "margin": 1, "reduced": {"status": "REJECT", "visited": 0, "ns": 2057400}, "whole": {"status": "REJECT", "visited": 0, "ns": 1402100}}
+{"id": "G361", "margin": 2, "whole": {"status": "REJECT", "visited": 0, "ns": 1288500}, "reduced": {"status": "REJECT", "visited": 0, "ns": 2292700}}
+{"id": "G367", "margin": 2, "reduced": {"status": "UNKNOWN", "visited": 128, "ns": 477587800}, "whole": {"status": "UNKNOWN", "visited": 128, "ns": 262186400}}
+{"id": "G373", "margin": 2, "whole": {"status": "REJECT", "visited": 0, "ns": 2097600}, "reduced": {"status": "REJECT", "visited": 0, "ns": 2809300}}
+{"id": "G379", "margin": 0, "reduced": {"status": "REJECT", "visited": 0, "ns": 1775400}, "whole": {"status": "REJECT", "visited": 0, "ns": 2540200}}
+{"id": "G385", "margin": 0, "whole": {"status": "REJECT", "visited": 0, "ns": 13352600}, "reduced": {"status": "REJECT", "visited": 0, "ns": 21590400}}
+{"id": "G391", "margin": 0, "reduced": {"status": "UNKNOWN", "visited": 128, "ns": 427554800}, "whole": {"status": "UNKNOWN", "visited": 128, "ns": 225558500}}
+{"id": "G397", "margin": 1, "whole": {"status": "REJECT", "visited": 0, "ns": 11906000}, "reduced": {"status": "REJECT", "visited": 0, "ns": 14837700}}
+{"id": "G403", "margin": 1, "reduced": {"status": "UNKNOWN", "visited": 128, "ns": 407197900}, "whole": {"status": "PASS", "visited": 122, "ns": 232621400}}
+{"id": "G409", "margin": 1, "whole": {"status": "UNKNOWN", "visited": 128, "ns": 363642700}, "reduced": {"status": "UNKNOWN", "visited": 128, "ns": 444604500}}
+{"id": "G415", "margin": 2, "reduced": {"status": "REJECT", "visited": 0, "ns": 1199500}, "whole": {"status": "REJECT", "visited": 0, "ns": 715900}}
+{"id": "G421", "margin": 2, "whole": {"status": "PASS", "visited": 128, "ns": 167515000}, "reduced": {"status": "UNKNOWN", "visited": 128, "ns": 338215000}}
+{"id": "G427", "margin": 2, "reduced": {"status": "UNKNOWN", "visited": 128, "ns": 320113100}, "whole": {"status": "UNKNOWN", "visited": 128, "ns": 271179600}}
+{"id": "G433", "margin": 0, "whole": {"status": "REJECT", "visited": 0, "ns": 690400}, "reduced": {"status": "REJECT", "visited": 0, "ns": 1104700}}
+{"id": "G439", "margin": 0, "reduced": {"status": "REJECT", "visited": 0, "ns": 914500}, "whole": {"status": "REJECT", "visited": 0, "ns": 565400}}
+{"id": "G445", "margin": 0, "whole": {"status": "REJECT", "visited": 0, "ns": 524700}, "reduced": {"status": "REJECT", "visited": 0, "ns": 976500}}
+{"id": "G451", "margin": 1, "reduced": {"status": "REJECT", "visited": 0, "ns": 1070100}, "whole": {"status": "REJECT", "visited": 0, "ns": 828900}}
+{"id": "G457", "margin": 1, "whole": {"status": "REJECT", "visited": 0, "ns": 565300}, "reduced": {"status": "REJECT", "visited": 0, "ns": 950500}}
+{"id": "G463", "margin": 1, "reduced": {"status": "REJECT", "visited": 0, "ns": 1136200}, "whole": {"status": "REJECT", "visited": 0, "ns": 798300}}
+{"id": "G469", "margin": 2, "whole": {"status": "REJECT", "visited": 0, "ns": 701100}, "reduced": {"status": "REJECT", "visited": 0, "ns": 1363700}}
+{"id": "G475", "margin": 2, "reduced": {"status": "UNKNOWN", "visited": 128, "ns": 298164700}, "whole": {"status": "UNKNOWN", "visited": 128, "ns": 219661100}}
+{"id": "G481", "margin": 2, "whole": {"status": "PASS", "visited": 72, "ns": 104968000}, "reduced": {"status": "PASS", "visited": 124, "ns": 320777700}}
+{"id": "G004", "margin": 0, "asymmetric": {"status": "REJECT", "witness": [-1, 1, "vertex", ["10023", "5442489/10000", "44706937/10000", "61967147/10000"], ["open", "-1/8", "1/8"]], "degree": 6, "cells": 280, "candidates": 35}, "ns": 851053100}
+{"id": "G022", "margin": 1, "asymmetric": {"status": "REJECT", "witness": [1, 1, "vertex", ["10089", "227953/250", "12299551/2500", "33964997/5000"], ["open", "3/4", "1"]], "degree": 6, "cells": 26, "candidates": 5}, "ns": 87291500}
+{"id": "G040", "margin": 2, "asymmetric": {"status": "PASS", "degree": 6, "cells": 460, "candidates": 56}, "ns": 1446480300}
+{"id": "G058", "margin": 0, "asymmetric": {"status": "REJECT", "witness": [-1, 1, "vertex", ["10049", "12767133/10000", "11533209/2000", "28629027/5000"], ["open", "-1/2", "-1/11"]], "degree": 6, "cells": 300, "candidates": 33}, "ns": 804319600}
+{"id": "G076", "margin": 1, "asymmetric": {"status": "PASS", "degree": 6, "cells": 464, "candidates": 56}, "ns": 1330000600}
+{"id": "G094", "margin": 2, "asymmetric": {"status": "PASS", "degree": 6, "cells": 600, "candidates": 56}, "ns": 1392394100}
+{"id": "G112", "margin": 0, "asymmetric": {"status": "REJECT", "witness": [1, 1, "vertex", ["10094", "510159/1000", "3610737/625", "1223391/250"], ["root", "-1", "-1"]], "degree": 6, "cells": 29, "candidates": 5}, "ns": 88418500}
+{"id": "G130", "margin": 1, "asymmetric": {"status": "REJECT", "witness": [1, 1, "vertex", ["9929", "7337531/10000", "58948473/2500", "153234257/10000"], ["open", "-1/4", "1/8"]], "degree": 6, "cells": 4, "candidates": 1}, "ns": 21672200}
+{"id": "G148", "margin": 2, "asymmetric": {"status": "PASS", "degree": 6, "cells": 440, "candidates": 56}, "ns": 1328299900}
+{"id": "G166", "margin": 0, "asymmetric": {"status": "REJECT", "witness": [-1, 1, "vertex", ["10050", "196811/100", "1026243/200", "278799/40"], ["open", "-1/3", "-1/16"]], "degree": 6, "cells": 416, "candidates": 33}, "ns": 722034100}
+{"id": "G184", "margin": 1, "asymmetric": {"status": "PASS", "degree": 6, "cells": 600, "candidates": 56}, "ns": 1413701300}
+{"id": "G202", "margin": 2, "asymmetric": {"status": "PASS", "degree": 6, "cells": 584, "candidates": 56}, "ns": 1402659900}
+{"id": "G220", "margin": 0, "asymmetric": {"status": "REJECT", "witness": [-1, 1, "vertex", ["10038", "14290489/5000", "16193231/2500", "6609787/1000"], ["open", "-1/5", "-1/22"]], "degree": 6, "cells": 430, "candidates": 33}, "ns": 895395500}
+{"id": "G238", "margin": 1, "asymmetric": {"status": "REJECT", "witness": [-1, 1, "vertex", ["10040", "439983/250", "752727/125", "772398/125"], ["open", "-1/7", "-1/14"]], "degree": 6, "cells": 400, "candidates": 33}, "ns": 781993400}
+{"id": "G256", "margin": 2, "asymmetric": {"status": "PASS", "degree": 6, "cells": 600, "candidates": 56}, "ns": 1350369800}
+{"id": "G274", "margin": 0, "asymmetric": {"status": "REJECT", "witness": [1, 1, "vertex", ["9938", "13808851/5000", "10698257/500", "9108177/625"], ["open", "-1/5", "1/39"]], "degree": 6, "cells": 4, "candidates": 1}, "ns": 20573500}
+{"id": "G292", "margin": 1, "asymmetric": {"status": "REJECT", "witness": [1, 1, "vertex", ["10067", "4340721/2000", "36146187/5000", "13836669/2500"], ["open", "1/2", "1"]], "degree": 6, "cells": 42, "candidates": 5}, "ns": 77034600}
+{"id": "G310", "margin": 2, "asymmetric": {"status": "REJECT", "witness": [1, 1, "vertex", ["9975", "63042/25", "4801167/200", "7734087/400"], ["open", "-1/3", "1/34"]], "degree": 6, "cells": 9, "candidates": 2}, "ns": 33223400}
+{"id": "G328", "margin": 0, "asymmetric": {"status": "REJECT", "witness": [1, 1, "vertex", ["9978", "11339997/2500", "2559357/250", "19337449/1250"], ["open", "-1/4", "1/97"]], "degree": 6, "cells": 9, "candidates": 2}, "ns": 33116700}
+{"id": "G346", "margin": 1, "asymmetric": {"status": "REJECT", "witness": [1, 1, "vertex", ["9958", "20428837/5000", "1209897/100", "86115171/5000"], ["open", "-1/2", "1/70"]], "degree": 6, "cells": 9, "candidates": 2}, "ns": 36361300}
+{"id": "G364", "margin": 2, "asymmetric": {"status": "PASS", "degree": 6, "cells": 664, "candidates": 56}, "ns": 1337082000}
+{"id": "G382", "margin": 0, "asymmetric": {"status": "REJECT", "witness": [1, 1, "vertex", ["10075", "782487/200", "1396249/200", "288951/40"], ["open", "-1/5", "1/65"]], "degree": 6, "cells": 37, "candidates": 6}, "ns": 91414200}
+{"id": "G400", "margin": 1, "asymmetric": {"status": "REJECT", "witness": [1, 1, "vertex", ["10066", "9243587/2500", "4554739/625", "36997583/5000"], ["open", "-1/8", "1/59"]], "degree": 6, "cells": 37, "candidates": 6}, "ns": 96973400}
+{"id": "G418", "margin": 2, "asymmetric": {"status": "REJECT", "witness": [1, 1, "vertex", ["10084", "8559987/2500", "1861729/250", "1948733/250"], ["open", "-1/4", "1/53"]], "degree": 6, "cells": 33, "candidates": 6}, "ns": 101290700}
+{"id": "G436", "margin": 0, "asymmetric": {"status": "REJECT", "witness": [1, 1, "vertex", ["9972", "2114064/625", "54713871/2500", "62675/4"], ["open", "-2/3", "1/52"]], "degree": 6, "cells": 9, "candidates": 2}, "ns": 37140200}
+{"id": "G454", "margin": 1, "asymmetric": {"status": "REJECT", "witness": [1, 1, "vertex", ["9971", "5773209/1250", "160403477/10000", "112294713/10000"], ["open", "-1/3", "1/97"]], "degree": 6, "cells": 9, "candidates": 2}, "ns": 32504600}
+{"id": "G472", "margin": 2, "asymmetric": {"status": "REJECT", "witness": [1, 1, "vertex", ["9942", "6009939/1250", "69052161/5000", "58472183/5000"], ["open", "-3/5", "-1/2"]], "degree": 6, "cells": 13, "candidates": 2}, "ns": 33768500}

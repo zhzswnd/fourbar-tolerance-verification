@@ -1,0 +1,3 @@
+'FourBar.R10.radial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourBar.R10.expanded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourBar.R10.simplex' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'FourBar.R12.circle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourBar.R12.commonDirection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourBar.R12.contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourBar.R12.contactResidual' depends on axioms: [propext, Classical.choice, Quot.sound]

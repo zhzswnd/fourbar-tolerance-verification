@@ -1,0 +1,14 @@
+Exact dominance or tie in all objectives 212652
+Other allocations with an exact lower-trial rejection 21723
+Grid candidates requiring a full-cycle pass 9
+(15, 12, 22, 11) Result(ok=True, witness=None, charts_checked=56, sign_cells=504, max_degree=12)
+(16, 13, 18, 14) Result(ok=True, witness=None, charts_checked=56, sign_cells=520, max_degree=12)
+(19, 15, 13, 16) Result(ok=True, witness=None, charts_checked=56, sign_cells=520, max_degree=12)
+(21, 15, 11, 17) Result(ok=True, witness=None, charts_checked=56, sign_cells=528, max_degree=12)
+(22, 15, 12, 15) Result(ok=True, witness=None, charts_checked=56, sign_cells=520, max_degree=12)
+(23, 15, 8, 19) Result(ok=True, witness=None, charts_checked=56, sign_cells=528, max_degree=12)
+(25, 13, 12, 15) Result(ok=True, witness=None, charts_checked=56, sign_cells=520, max_degree=12)
+(25, 14, 7, 20) Result(ok=True, witness=None, charts_checked=56, sign_cells=520, max_degree=12)
+(25, 15, 2, 25) Result(ok=True, witness=None, charts_checked=56, sign_cells=536, max_degree=12)
+Continuous certificate Result(ok=True, witness=None, charts_checked=56, sign_cells=520, max_degree=12)
+PASS

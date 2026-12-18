@@ -1,0 +1,8 @@
+t,role,sign_p,sign_q,multiplicity_p,multiplicity_q
+-1,seam,-1,-1,0,0
+-1/2,open_cell_representative,-1,-1,0,0
+0,root,0,-1,1,0
+1/4,open_cell_representative,1,-1,0,0
+1/2,root,0,0,2,1
+3/4,open_cell_representative,1,1,0,0
+1,seam,1,1,0,0

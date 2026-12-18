@@ -1,0 +1,96 @@
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+V6 FourBar/Model
+V6 FourBar/Example
+V6 FourBar/Separation
+V6 FourBar/Attainment
+V6 FourBar
+V6 Audit
+FourBar.upper_unique {q : FourBar.Link} (h : FourBar.Regular q) (θ : ℝ) : ∃! φ, FourBar.Upper q θ φ
+FourBar.strict_separation {q : FourBar.Link} (hq : FourBar.Vertex FourBar.P FourBar.H q) (θ τ : ℝ) :
+  FourBar.deviation FourBar.P q θ < FourBar.deviation FourBar.P FourBar.W τ
+FourBar.attained_strict_cap : FourBar.MV FourBar.P FourBar.H < FourBar.cut ∧ FourBar.cut < FourBar.M FourBar.P FourBar.H
+FourBar.counterexample :
+  FourBar.Valid FourBar.P FourBar.H ∧
+    FourBar.Inside FourBar.P FourBar.H FourBar.W ∧
+      ¬FourBar.Vertex FourBar.P FourBar.H FourBar.W ∧ FourBar.MV FourBar.P FourBar.H < FourBar.M FourBar.P FourBar.H
+FourBar.attained_counterexample :
+  FourBar.Valid FourBar.P FourBar.H ∧
+    IsGreatest (FourBar.values FourBar.P (FourBar.Inside FourBar.P FourBar.H)) (FourBar.M FourBar.P FourBar.H) ∧
+      IsGreatest (FourBar.values FourBar.P (FourBar.Vertex FourBar.P FourBar.H)) (FourBar.MV FourBar.P FourBar.H) ∧
+        FourBar.MV FourBar.P FourBar.H < FourBar.M FourBar.P FourBar.H
+FourBar.not_universal : ¬∀ (p h : FourBar.Link), FourBar.Valid p h → FourBar.M p h = FourBar.MV p h
+'FourBar.upper_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourBar.strict_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourBar.attained_strict_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourBar.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourBar.attained_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourBar.not_universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+V7 FourBar/Model
+V7 FourBar/Residual
+V7 FourBar/SmallExample
+V7 FourBar/SmallSeparation
+V7 FourBar/SmallAttainment
+V7 FourBar
+V7 Audit
+FourBar.Small.certified_under_one_percent :
+  FourBar.Valid FourBar.Small.P FourBar.Small.H ∧
+    FourBar.Inside FourBar.Small.P FourBar.Small.H FourBar.Small.W ∧
+      ¬FourBar.Vertex FourBar.Small.P FourBar.Small.H FourBar.Small.W ∧
+        (FourBar.Small.H.d < 1e-2 * FourBar.Small.P.d ∧
+            FourBar.Small.H.a < 1e-2 * FourBar.Small.P.a ∧
+              FourBar.Small.H.b < 1e-2 * FourBar.Small.P.b ∧ FourBar.Small.H.c < 1e-2 * FourBar.Small.P.c) ∧
+          IsGreatest (FourBar.values FourBar.Small.P (FourBar.Inside FourBar.Small.P FourBar.Small.H))
+              (FourBar.M FourBar.Small.P FourBar.Small.H) ∧
+            IsGreatest (FourBar.values FourBar.Small.P (FourBar.Vertex FourBar.Small.P FourBar.Small.H))
+                (FourBar.MV FourBar.Small.P FourBar.Small.H) ∧
+              FourBar.MV FourBar.Small.P FourBar.Small.H < FourBar.Small.cut ∧
+                FourBar.Small.cut < FourBar.M FourBar.Small.P FourBar.Small.H
+FourBar.Small.strict_separation {q : FourBar.Link} (hq : FourBar.Vertex FourBar.Small.P FourBar.Small.H q) (θ τ : ℝ) :
+  FourBar.deviation FourBar.Small.P q θ < FourBar.deviation FourBar.Small.P FourBar.Small.W τ
+FourBar.Small.attained_strict_cap :
+  FourBar.MV FourBar.Small.P FourBar.Small.H < FourBar.Small.cut ∧
+    FourBar.Small.cut < FourBar.M FourBar.Small.P FourBar.Small.H
+FourBar.Screen.three_coordinates (z u v w : FourBar.Screen.Vec) {x y t p h r : ℝ} (hu : FourBar.Screen.sqNorm u = 1)
+  (hv : FourBar.Screen.sqNorm v = 1) (hw : FourBar.Screen.sqNorm w = 1) (xl : -p ≤ x) (xu : x ≤ p) (yl : -h ≤ y)
+  (yu : y ≤ h) (tl : -r ≤ t) (tu : t ≤ r) :
+  (∃ x' y' t',
+      FourBar.Screen.atEnds x' p ∧
+        FourBar.Screen.atEnds y' h ∧
+          FourBar.Screen.atEnds t' r ∧
+            FourBar.Screen.R z u v w x' y' t' ≤ FourBar.Screen.R z u v w x y t + p ^ 2 + h ^ 2 + r ^ 2) ∧
+    ∃ x' y' t',
+      FourBar.Screen.atEnds x' p ∧
+        FourBar.Screen.atEnds y' h ∧
+          FourBar.Screen.atEnds t' r ∧ FourBar.Screen.R z u v w x y t ≤ FourBar.Screen.R z u v w x' y' t'
+'FourBar.Small.certified_under_one_percent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourBar.Small.strict_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourBar.Small.attained_strict_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourBar.Screen.three_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+V8 FourBar/Model
+V8 FourBar/Residual
+V8 FourBar/Decision
+V8 FourBar
+V8 Audit
+FourBar.V8.heron_four_corners (c : ℝ) {q0 q q1 w0 w w1 : ℝ} (hql : q0 ≤ q) (hqu : q ≤ q1) (hwl : w0 ≤ w)
+  (hwu : w ≤ w1) :
+  min (min (FourBar.V8.heron q0 c w0) (FourBar.V8.heron q0 c w1))
+      (min (FourBar.V8.heron q1 c w0) (FourBar.V8.heron q1 c w1)) ≤
+    FourBar.V8.heron q c w
+FourBar.V8.derivative_squared (rho c x y w : ℝ) (h : x ^ 2 + y ^ 2 = 1) (hw : w = rho ^ 2 + c ^ 2 + 2 * rho * c * x) :
+  (2 * rho * c * y) ^ 2 = FourBar.V8.heron (rho ^ 2) (c ^ 2) w
+FourBar.V8.projection_min (W v : ℝ × ℝ) (x : ℝ) (hv : FourBar.Screen.sqNorm v = 1) :
+  FourBar.Screen.sqNorm (FourBar.Screen.shift W v (-FourBar.V8.dot W v)) ≤
+    FourBar.Screen.sqNorm (FourBar.Screen.shift W v x)
+FourBar.V8.safe_accept {M MV cut cap vertexUpper : ℝ} (hMV : MV ≤ vertexUpper) (hGap : M ≤ MV + cap)
+  (hTest : vertexUpper + cap ≤ cut) : M ≤ cut
+FourBar.V8.safe_reject {M witnessed cut : ℝ} (hWitness : witnessed ≤ M) (hTest : cut < witnessed) : cut < M
+FourBar.V8.residual_sign {f : ℝ → ℝ} {z s : ℝ} (hs : s ∈ Set.Icc 0 Real.pi) (_hz : z ∈ Set.Icc 0 Real.pi)
+  (hc : ContinuousOn f (Set.Icc 0 Real.pi)) (h0 : 0 < f 0) (hp : f Real.pi < 0) (he : f z = 0)
+  (uniq : ∀ a ∈ Set.Icc 0 Real.pi, f a = 0 → a = z) : (0 < f s ↔ s < z) ∧ (f s < 0 ↔ z < s)
+'FourBar.V8.heron_four_corners' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourBar.V8.derivative_squared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourBar.V8.projection_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourBar.V8.safe_accept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourBar.V8.safe_reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourBar.V8.residual_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS

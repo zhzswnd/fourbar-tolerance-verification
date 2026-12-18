@@ -1,0 +1,39 @@
+{
+  "arms": [
+    "D12",
+    "D8",
+    "D6",
+    "P6",
+    "O6",
+    "whole"
+  ],
+  "rounds": 6,
+  "python": "3.9.13 (tags/v3.9.13:6de2ca5, May 17 2022, 16:36:42) [MSC v.1929 64 bit (AMD64)]",
+  "system": "Windows-10-10.0.26200-SP0",
+  "options": {
+    "interval_bits": 128,
+    "wholebox_depth": 24,
+    "wholebox_visited_cap": 1024,
+    "exact_seed_t_strings": [
+      "0",
+      "-1",
+      "1",
+      "-1/2",
+      "1/2"
+    ]
+  },
+  "hashes": {
+    "methods/endpoint.py": "479f5020a247664d1a1a58bf9a8e6cf66e9e2a6ba2c94ec07c29fc2b49e8a172",
+    "methods/benchmark.py": "2f520e56f5535c2777199a544c573db1c44021eb8d487f6ea29c4d4e50270e69",
+    "methods/inputs.json": "64231637259edba42fac9eba817ffe6083dc097745232621bf3fb9b803c0c954",
+    "methods/reduced.py": "bfeb6650e2205a5f3f823cc183698cc514bd9e1bf9e354bde4604c464dd3612c",
+    "methods/original/full_box.py": "776e1d1ef23e6b50aaaa22a5bf8de68351e7fd216550734ab632be0ac9570196",
+    "methods/original/interval_support.py": "cee2ce7f8c5867d7acfce7fce6876cf7a06be10c46795f8fe1e27f52317d459e",
+    "methods/original/compare_worker.py": "f7b8379746158fba2df7a5cbe88266a1ba680e915bca4c9f7d8d172a675509dc",
+    "methods/../code/sextic.py": "312b03f9748e49aa6e363c60f434c20a2aed13b86fbcd1f9a2172c6c29c12de0",
+    "methods/../code/scripts/check4r.py": "5979b3cbc9a7f1a72bb40bdf1e60b86b058a59cc840483c05d20fbb764d7bcfe",
+    "methods/../code/legacy/v3/supplement/exact.py": "32e7bf59b56ce053f0ab9a5ad857d262361a6a1b2b300150d1e43649f8134d99",
+    "trials/matched.py": "a2b56bfd9c8722e6dc7b45ed8f7900005dec95f7e2bd9e2620fd0451d7ab3f0a",
+    "trials/ablate.py": "311536c8b4a2c16f231745f7cebdd7ad2e9234eb0067015bc1d6312b6d9a2c3d"
+  }
+}

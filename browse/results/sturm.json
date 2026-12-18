@@ -1,0 +1,198 @@
+[
+  {
+    "id": "A09_centered_compatibility",
+    "lists": 56,
+    "polys": 664,
+    "groups": 336,
+    "status": "PASS"
+  },
+  {
+    "id": "S1-near",
+    "lists": 56,
+    "polys": 664,
+    "groups": 576,
+    "status": "PASS"
+  },
+  {
+    "id": "B04_scale_equality_only_coupler",
+    "lists": 56,
+    "polys": 608,
+    "groups": 248,
+    "status": "PASS"
+  },
+  {
+    "id": "A01-fixed",
+    "lists": 35,
+    "polys": 395,
+    "groups": 250,
+    "status": "REJECT"
+  },
+  {
+    "id": "A17-fixed",
+    "lists": 56,
+    "polys": 664,
+    "groups": 572,
+    "status": "PASS"
+  },
+  {
+    "id": "Tatiekam-012",
+    "lists": 56,
+    "polys": 660,
+    "groups": 620,
+    "status": "PASS"
+  },
+  {
+    "id": "Akhadkar-040",
+    "lists": 56,
+    "polys": 664,
+    "groups": 480,
+    "status": "PASS"
+  },
+  {
+    "id": "V6-edge-only-violation",
+    "lists": 25,
+    "polys": 284,
+    "groups": 130,
+    "status": "REJECT"
+  },
+  {
+    "id": "A01_asym_equal_axial",
+    "lists": 0,
+    "polys": 0,
+    "groups": 0,
+    "status": "PASS"
+  },
+  {
+    "id": "A02_asym_upper_reject",
+    "lists": 0,
+    "polys": 0,
+    "groups": 0,
+    "status": "REJECT"
+  },
+  {
+    "id": "A03_asym_lower_reject",
+    "lists": 0,
+    "polys": 0,
+    "groups": 0,
+    "status": "REJECT"
+  },
+  {
+    "id": "A04_asym_full_accept",
+    "lists": 56,
+    "polys": 664,
+    "groups": 336,
+    "status": "PASS"
+  },
+  {
+    "id": "A05_lower_seam",
+    "lists": 0,
+    "polys": 0,
+    "groups": 0,
+    "status": "REJECT"
+  },
+  {
+    "id": "A06_upper_seam",
+    "lists": 0,
+    "polys": 0,
+    "groups": 0,
+    "status": "REJECT"
+  },
+  {
+    "id": "A07_full_rocker_edge",
+    "lists": 25,
+    "polys": 284,
+    "groups": 130,
+    "status": "REJECT"
+  },
+  {
+    "id": "A08_asym_cycle_reject",
+    "lists": 11,
+    "polys": 99,
+    "groups": 30,
+    "status": "REJECT"
+  },
+  {
+    "id": "A09_centered_compatibility",
+    "lists": 56,
+    "polys": 664,
+    "groups": 336,
+    "status": "PASS"
+  },
+  {
+    "id": "A10_invalid_change_point",
+    "lists": 0,
+    "polys": 0,
+    "groups": 0,
+    "status": "INVALID"
+  },
+  {
+    "id": "design1",
+    "lists": 56,
+    "polys": 664,
+    "groups": 480,
+    "status": "PASS"
+  },
+  {
+    "id": "design2",
+    "lists": 56,
+    "polys": 664,
+    "groups": 464,
+    "status": "PASS"
+  },
+  {
+    "id": "design3",
+    "lists": 56,
+    "polys": 664,
+    "groups": 464,
+    "status": "PASS"
+  },
+  {
+    "id": "design4",
+    "lists": 56,
+    "polys": 664,
+    "groups": 464,
+    "status": "PASS"
+  },
+  {
+    "id": "design5",
+    "lists": 56,
+    "polys": 664,
+    "groups": 464,
+    "status": "PASS"
+  },
+  {
+    "id": "design6",
+    "lists": 56,
+    "polys": 664,
+    "groups": 472,
+    "status": "PASS"
+  },
+  {
+    "id": "design7",
+    "lists": 56,
+    "polys": 664,
+    "groups": 472,
+    "status": "PASS"
+  },
+  {
+    "id": "design8",
+    "lists": 56,
+    "polys": 664,
+    "groups": 464,
+    "status": "PASS"
+  },
+  {
+    "id": "design9",
+    "lists": 56,
+    "polys": 664,
+    "groups": 448,
+    "status": "PASS"
+  },
+  {
+    "id": "design10",
+    "lists": 56,
+    "polys": 664,
+    "groups": 464,
+    "status": "PASS"
+  }
+]

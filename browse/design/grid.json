@@ -1,0 +1,257 @@
+{
+  "step_mm": "1/50",
+  "caps": [
+    25,
+    15,
+    25,
+    25
+  ],
+  "grid_size": 234375,
+  "probe_order": [
+    20,
+    15,
+    25,
+    10,
+    30,
+    5,
+    0,
+    35,
+    40
+  ],
+  "screened_by_phase": {
+    "20": 21759
+  },
+  "full_queries": [
+    {
+      "h": [
+        25,
+        15,
+        2,
+        25
+      ],
+      "ok": true,
+      "witness": null,
+      "charts_checked": 56,
+      "sign_cells": 536,
+      "max_degree": 6
+    },
+    {
+      "h": [
+        25,
+        15,
+        7,
+        19
+      ],
+      "ok": false,
+      "witness": [
+        1,
+        -1,
+        "vertex",
+        [
+          12675,
+          5415,
+          13977,
+          13506
+        ],
+        [
+          "open",
+          "4/19",
+          "5/21"
+        ]
+      ],
+      "charts_checked": 11,
+      "sign_cells": 64,
+      "max_degree": 6
+    },
+    {
+      "h": [
+        25,
+        14,
+        7,
+        20
+      ],
+      "ok": true,
+      "witness": null,
+      "charts_checked": 56,
+      "sign_cells": 520,
+      "max_degree": 6
+    },
+    {
+      "h": [
+        25,
+        14,
+        12,
+        14
+      ],
+      "ok": false,
+      "witness": [
+        1,
+        -1,
+        "vertex",
+        [
+          12675,
+          5414,
+          13982,
+          13511
+        ],
+        [
+          "open",
+          "3/14",
+          "4/17"
+        ]
+      ],
+      "charts_checked": 11,
+      "sign_cells": 56,
+      "max_degree": 6
+    },
+    {
+      "h": [
+        25,
+        13,
+        12,
+        15
+      ],
+      "ok": true,
+      "witness": null,
+      "charts_checked": 56,
+      "sign_cells": 520,
+      "max_degree": 6
+    },
+    {
+      "h": [
+        22,
+        15,
+        12,
+        15
+      ],
+      "ok": true,
+      "witness": null,
+      "charts_checked": 56,
+      "sign_cells": 520,
+      "max_degree": 6
+    },
+    {
+      "h": [
+        19,
+        15,
+        13,
+        16
+      ],
+      "ok": true,
+      "witness": null,
+      "charts_checked": 56,
+      "sign_cells": 520,
+      "max_degree": 6
+    },
+    {
+      "h": [
+        23,
+        15,
+        9,
+        18
+      ],
+      "ok": false,
+      "witness": [
+        1,
+        -1,
+        "vertex",
+        [
+          12677,
+          5415,
+          13979,
+          13507
+        ],
+        [
+          "open",
+          "3/14",
+          "2/9"
+        ]
+      ],
+      "charts_checked": 11,
+      "sign_cells": 64,
+      "max_degree": 6
+    },
+    {
+      "h": [
+        23,
+        15,
+        8,
+        19
+      ],
+      "ok": true,
+      "witness": null,
+      "charts_checked": 56,
+      "sign_cells": 528,
+      "max_degree": 6
+    },
+    {
+      "h": [
+        21,
+        15,
+        11,
+        17
+      ],
+      "ok": true,
+      "witness": null,
+      "charts_checked": 56,
+      "sign_cells": 528,
+      "max_degree": 6
+    },
+    {
+      "h": [
+        16,
+        13,
+        18,
+        14
+      ],
+      "ok": true,
+      "witness": null,
+      "charts_checked": 56,
+      "sign_cells": 520,
+      "max_degree": 6
+    },
+    {
+      "h": [
+        15,
+        11,
+        22,
+        12
+      ],
+      "ok": false,
+      "witness": [
+        1,
+        -1,
+        "vertex",
+        [
+          12685,
+          5411,
+          13992,
+          13513
+        ],
+        [
+          "open",
+          "3/17",
+          "2/11"
+        ]
+      ],
+      "charts_checked": 11,
+      "sign_cells": 56,
+      "max_degree": 6
+    },
+    {
+      "h": [
+        15,
+        12,
+        22,
+        11
+      ],
+      "ok": true,
+      "witness": null,
+      "charts_checked": 56,
+      "sign_cells": 504,
+      "max_degree": 6
+    }
+  ],
+  "unique_tested": 21772,
+  "objective_skips": 212603
+}

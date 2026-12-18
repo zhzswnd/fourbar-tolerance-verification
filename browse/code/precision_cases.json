@@ -1,0 +1,170 @@
+[
+  {
+    "id": "A01-fixed",
+    "group": "public-fixed",
+    "design": "A01",
+    "P": [
+      "4529/10",
+      "85/2",
+      "2803/10",
+      "2803/10"
+    ],
+    "H": [
+      "4529/20000",
+      "17/80",
+      "2803/10000",
+      "2803/1000"
+    ],
+    "tau": "1228174070637/281474976710656",
+    "allowance_deg_display": "0.5",
+    "recipe": "round-robin preset engineering allowance; independent sensitivity rerun with half-angle rounded to nearest dyadic denominator \u22642^48",
+    "tau_original": "43633508207015664865288528420297707/10000000000000000000000000000000000000"
+  },
+  {
+    "id": "A10-fixed",
+    "group": "public-fixed",
+    "design": "A10",
+    "P": [
+      "439",
+      "647/10",
+      "1428/5",
+      "1428/5"
+    ],
+    "H": [
+      "439/2000",
+      "647/2000",
+      "357/1250",
+      "357/125"
+    ],
+    "tau": "1228174070637/281474976710656",
+    "allowance_deg_display": "0.5",
+    "recipe": "round-robin preset engineering allowance; independent sensitivity rerun with half-angle rounded to nearest dyadic denominator \u22642^48",
+    "tau_original": "43633508207015664865288528420297707/10000000000000000000000000000000000000"
+  },
+  {
+    "id": "A20-fixed",
+    "group": "public-fixed",
+    "design": "A20",
+    "P": [
+      "2129/5",
+      "438/5",
+      "1457/5",
+      "1457/5"
+    ],
+    "H": [
+      "2129/10000",
+      "219/500",
+      "1457/5000",
+      "1457/500"
+    ],
+    "tau": "2456394908161/281474976710656",
+    "allowance_deg_display": "1.0",
+    "recipe": "round-robin preset engineering allowance; independent sensitivity rerun with half-angle rounded to nearest dyadic denominator \u22642^48",
+    "tau_original": "43634338953793946672680990306009549/5000000000000000000000000000000000000"
+  },
+  {
+    "id": "A30-fixed",
+    "group": "public-fixed",
+    "design": "A30",
+    "P": [
+      "4229/10",
+      "574/5",
+      "2861/10",
+      "2861/10"
+    ],
+    "H": [
+      "4229/20000",
+      "287/500",
+      "2861/10000",
+      "2861/1000"
+    ],
+    "tau": "4913163994153/281474976710656",
+    "allowance_deg_display": "2.0",
+    "recipe": "round-robin preset engineering allowance; independent sensitivity rerun with half-angle rounded to nearest dyadic denominator \u22642^48",
+    "tau_original": "1090941558013599110320555951232989/62500000000000000000000000000000000"
+  },
+  {
+    "id": "S1-near",
+    "group": "public-near",
+    "design": "S1",
+    "P": [
+      "250",
+      "80",
+      "200",
+      "190"
+    ],
+    "H": [
+      "1/8",
+      "2/5",
+      "1/5",
+      "19/10"
+    ],
+    "tau": "1618044193091/281474976710656",
+    "allowance_deg_display": "0.65871633262338456",
+    "recipe": "prior V5 vertex anchor plus .0001 deg; independent sensitivity rerun with half-angle rounded to nearest dyadic denominator \u22642^48",
+    "tau_original": "2874223868849286967723550000888337/500000000000000000000000000000000000"
+  },
+  {
+    "id": "D1-near",
+    "group": "public-near",
+    "design": "D1",
+    "P": [
+      "95",
+      "30",
+      "104",
+      "60"
+    ],
+    "H": [
+      "19/400",
+      "3/20",
+      "13/125",
+      "3/5"
+    ],
+    "tau": "790351870739/70368744177664",
+    "allowance_deg_display": "1.2869896439901142",
+    "recipe": "prior V5 vertex anchor plus -.0001 deg; independent sensitivity rerun with half-angle rounded to nearest dyadic denominator \u22642^48",
+    "tau_original": "2246315121792026109299498270278369/200000000000000000000000000000000000"
+  },
+  {
+    "id": "stress-3-0560-near",
+    "group": "stress",
+    "design": "stress-3-0560",
+    "P": [
+      "1.0",
+      "0.22998092",
+      "1.63692921",
+      "1.36108067"
+    ],
+    "H": [
+      "0.20089047",
+      "0.19885975",
+      "0.04606986",
+      "0.00097468"
+    ],
+    "tau": "147146241625683/281474976710656",
+    "allowance_deg_display": "55.198299003429337",
+    "recipe": "V7 stress geometry, vertex anchor plus .05 deg; independent sensitivity rerun with half-angle rounded to nearest dyadic denominator \u22642^48",
+    "tau_original": "26138423270382431502645880727324703/50000000000000000000000000000000000"
+  },
+  {
+    "id": "V6-edge-only-violation",
+    "group": "counterexample",
+    "design": "V6",
+    "P": [
+      "1.00806",
+      "2e-12",
+      ".984156",
+      ".269008"
+    ],
+    "H": [
+      ".00806",
+      "1e-12",
+      ".000004",
+      ".091758"
+    ],
+    "tau": "6313969451573/281474976710656",
+    "allowance_deg_display": "2.5700554015379791",
+    "recipe": "within a sub-microdegree band around V6; independent sensitivity rerun with half-angle rounded to nearest dyadic denominator \u22642^48",
+    "tau_original": "897269025525208860709652716162769/40000000000000000000000000000000000"
+  }
+]

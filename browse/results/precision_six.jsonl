@@ -1,0 +1,8 @@
+{"id": "A01-fixed", "group": "public-fixed", "ok": false, "witness": [-1, 1, "vertex", [9062529, 854250, 5600394, 5549940], ["open", "-1/4", "-1/19"]], "charts_checked": 35, "sign_cells": 318, "max_degree": 6, "match": true}
+{"id": "A10-fixed", "group": "public-fixed", "ok": false, "witness": [-1, 1, "vertex", [4392195, 650235, 2853144, 2827440], ["open", "-1/4", "-1/29"]], "charts_checked": 35, "sign_cells": 462, "max_degree": 6, "match": true}
+{"id": "A20-fixed", "group": "public-fixed", "ok": true, "witness": null, "charts_checked": 56, "sign_cells": 632, "max_degree": 6, "match": true}
+{"id": "A30-fixed", "group": "public-fixed", "ok": true, "witness": null, "charts_checked": 56, "sign_cells": 632, "max_degree": 6, "match": true}
+{"id": "S1-near", "group": "public-near", "ok": true, "witness": null, "charts_checked": 56, "sign_cells": 632, "max_degree": 6, "match": true}
+{"id": "D1-near", "group": "public-near", "ok": false, "witness": [1, -1, "vertex", [189905, 60300, 208208, 118800], ["open", "1/25", "1/21"]], "charts_checked": 11, "sign_cells": 98, "max_degree": 6, "match": true}
+{"id": "stress-3-0560-near", "group": "stress", "ok": true, "witness": null, "charts_checked": 56, "sign_cells": 496, "max_degree": 6, "match": true}
+{"id": "V6-edge-only-violation", "group": "counterexample", "ok": false, "witness": [1, -1, "rocker", [1000000000000, 1], ["root", "-1", "-1"]], "charts_checked": 25, "sign_cells": 153, "max_degree": 6, "match": true}

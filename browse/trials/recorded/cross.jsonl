@@ -1,0 +1,173 @@
+{"id": "A01-fixed", "ref": {"legacy": "REJECT"}, "status": "REJECT", "witness": [-1, 1, "vertex", ["9062529/20000", "3417/80", "2800197/10000", "277497/1000"], ["open", "-1/4", "-1/19"]], "degree": 6, "cells": 103, "candidates": 24}
+{"id": "A01-near", "ref": {"legacy": "REJECT"}, "status": "REJECT", "witness": [-1, 1, "vertex", ["9062529/20000", "3417/80", "2800197/10000", "277497/1000"], ["open", "1/56", "1/24"]], "degree": 6, "cells": 104, "candidates": 24}
+{"id": "A01-bridge", "ref": {"legacy": "PASS"}, "status": "PASS", "degree": 6, "cells": 152, "candidates": 38}
+{"id": "A02-fixed", "ref": {"legacy": "PASS"}, "status": "PASS", "degree": 6, "cells": 144, "candidates": 38}
+{"id": "A03-fixed", "ref": {"legacy": "PASS"}, "status": "PASS", "degree": 6, "cells": 148, "candidates": 38}
+{"id": "A04-fixed", "ref": {"legacy": "REJECT"}, "status": "REJECT", "witness": [-1, 1, "vertex", ["8938467/20000", "50049/1000", "2840157/10000", "281457/1000"], ["open", "-1/6", "-1/22"]], "degree": 6, "cells": 129, "candidates": 24}
+{"id": "A05-fixed", "ref": {"legacy": "PASS"}, "status": "PASS", "degree": 6, "cells": 144, "candidates": 38}
+{"id": "A05-near", "ref": {"legacy": "PASS"}, "status": "PASS", "degree": 6, "cells": 144, "candidates": 38}
+{"id": "A06-fixed", "ref": {"legacy": "PASS"}, "status": "PASS", "degree": 6, "cells": 176, "candidates": 38}
+{"id": "A07-fixed", "ref": {"legacy": "REJECT"}, "status": "REJECT", "witness": [-1, 1, "vertex", ["1822911/4000", "22089/400", "1325673/5000", "131373/500"], ["open", "-15/16", "-1/24"]], "degree": 6, "cells": 91, "candidates": 22}
+{"id": "A08-fixed", "ref": {"legacy": "PASS"}, "status": "PASS", "degree": 6, "cells": 184, "candidates": 38}
+{"id": "A09-fixed", "ref": {"legacy": "PASS"}, "status": "PASS", "degree": 6, "cells": 180, "candidates": 38}
+{"id": "A09-near", "ref": {"legacy": "PASS"}, "status": "PASS", "degree": 6, "cells": 180, "candidates": 38}
+{"id": "A10-fixed", "ref": {"legacy": "REJECT"}, "status": "REJECT", "witness": [-1, 1, "vertex", ["878439/2000", "130047/2000", "356643/1250", "35343/125"], ["open", "-1/4", "-1/29"]], "degree": 6, "cells": 139, "candidates": 24}
+{"id": "A11-fixed", "ref": {"legacy": "REJECT"}, "status": "REJECT", "witness": [-1, 1, "vertex", ["2243121/5000", "131253/2000", "168831/625", "33462/125"], ["open", "-1/6", "-1/14"]], "degree": 6, "cells": 115, "candidates": 24}
+{"id": "A12-fixed", "ref": {"legacy": "PASS"}, "status": "PASS", "degree": 6, "cells": 184, "candidates": 38}
+{"id": "A13-fixed", "ref": {"legacy": "REJECT"}, "status": "REJECT", "witness": [-1, 1, "vertex", ["1778889/4000", "137907/2000", "136863/500", "13563/50"], ["open", "-1/2", "-1/30"]], "degree": 6, "cells": 133, "candidates": 22}
+{"id": "A13-near", "ref": {"legacy": "PASS"}, "status": "PASS", "degree": 6, "cells": 180, "candidates": 38}
+{"id": "A14-fixed", "ref": {"legacy": "PASS"}, "status": "PASS", "degree": 6, "cells": 190, "candidates": 38}
+{"id": "A15-fixed", "ref": {"legacy": "PASS"}, "status": "PASS", "degree": 6, "cells": 184, "candidates": 38}
+{"id": "A16-fixed", "ref": {"legacy": "REJECT"}, "status": "REJECT", "witness": [-1, 1, "vertex", ["8886441/20000", "150643/2000", "270729/1000", "26829/100"], ["open", "-2/3", "-1/33"]], "degree": 6, "cells": 135, "candidates": 22}
+{"id": "A17-fixed", "ref": {"legacy": "PASS"}, "status": "PASS", "degree": 6, "cells": 190, "candidates": 38}
+{"id": "A17-near", "ref": {"legacy": "REJECT"}, "status": "REJECT", "witness": [-1, 1, "vertex", ["2163081/5000", "19899/250", "2864133/10000", "283833/1000"], ["open", "1/57", "2/57"]], "degree": 6, "cells": 140, "candidates": 24}
+{"id": "A18-fixed", "ref": {"legacy": "PASS"}, "status": "PASS", "degree": 6, "cells": 186, "candidates": 38}
+{"id": "A19-fixed", "ref": {"legacy": "REJECT"}, "status": "REJECT", "witness": [-1, 1, "vertex", ["8762379/20000", "169349/2000", "2754243/10000", "272943/1000"], ["open", "-1/2", "-1/37"]], "degree": 6, "cells": 139, "candidates": 22}
+{"id": "A19-bridge", "ref": {"legacy": "PASS"}, "status": "PASS", "degree": 6, "cells": 188, "candidates": 38}
+{"id": "A20-fixed", "ref": {"legacy": "PASS"}, "status": "PASS", "degree": 6, "cells": 192, "candidates": 38}
+{"id": "A21-fixed", "ref": {"legacy": "PASS"}, "status": "PASS", "degree": 6, "cells": 190, "candidates": 38}
+{"id": "A21-near", "ref": {"legacy": "PASS"}, "status": "PASS", "degree": 6, "cells": 190, "candidates": 38}
+{"id": "A22-fixed", "ref": {"legacy": "REJECT"}, "status": "REJECT", "witness": [-1, 1, "vertex", ["4256127/10000", "93063/1000", "2896101/10000", "287001/1000"], ["open", "-1/3", "-1/40"]], "degree": 6, "cells": 137, "candidates": 24}
+{"id": "A23-fixed", "ref": {"legacy": "REJECT"}, "status": "REJECT", "witness": [-1, 1, "vertex", ["4388193/10000", "36019/400", "1361637/5000", "134937/500"], ["open", "-1/6", "-1/19"]], "degree": 6, "cells": 137, "candidates": 22}
+{"id": "A24-fixed", "ref": {"legacy": "PASS"}, "status": "PASS", "degree": 6, "cells": 192, "candidates": 38}
+{"id": "A25-fixed", "ref": {"legacy": "REJECT"}, "status": "REJECT", "witness": [-1, 1, "vertex", ["2163081/5000", "47959/500", "2788209/10000", "276309/1000"], ["open", "-1/2", "-1/41"]], "degree": 6, "cells": 143, "candidates": 22}
+{"id": "A25-near", "ref": {"legacy": "PASS"}, "status": "PASS", "degree": 6, "cells": 192, "candidates": 38}
+{"id": "A26-fixed", "ref": {"legacy": "PASS"}, "status": "PASS", "degree": 6, "cells": 192, "candidates": 38}
+{"id": "A27-fixed", "ref": {"legacy": "PASS"}, "status": "PASS", "degree": 6, "cells": 190, "candidates": 38}
+{"id": "A28-fixed", "ref": {"legacy": "REJECT"}, "status": "REJECT", "witness": [-1, 1, "vertex", ["8486241/20000", "104873/1000", "2868129/10000", "284229/1000"], ["open", "-1/4", "-1/45"]], "degree": 6, "cells": 137, "candidates": 22}
+{"id": "A29-fixed", "ref": {"legacy": "REJECT"}, "status": "REJECT", "witness": [-1, 1, "vertex", ["2139069/5000", "220497/2000", "1405593/5000", "139293/500"], ["open", "-1/5", "-1/23"]], "degree": 6, "cells": 143, "candidates": 24}
+{"id": "A29-near", "ref": {"legacy": "PASS"}, "status": "PASS", "degree": 6, "cells": 192, "candidates": 38}
+{"id": "A30-fixed", "ref": {"legacy": "PASS"}, "status": "PASS", "degree": 6, "cells": 192, "candidates": 38}
+{"id": "A31-fixed", "ref": {"legacy": "REJECT"}, "status": "REJECT", "witness": [-1, 1, "vertex", ["426213/1000", "117609/1000", "175824/625", "34848/125"], ["open", "-1/2", "-1/49"]], "degree": 6, "cells": 143, "candidates": 22}
+{"id": "A32-fixed", "ref": {"legacy": "PASS"}, "status": "PASS", "degree": 6, "cells": 192, "candidates": 38}
+{"id": "A33-fixed", "ref": {"legacy": "PASS"}, "status": "PASS", "degree": 6, "cells": 192, "candidates": 38}
+{"id": "A33-near", "ref": {"legacy": "REJECT"}, "status": "REJECT", "witness": [-1, 1, "vertex", ["2087043/5000", "127233/1000", "2898099/10000", "287199/1000"], ["open", "1/124", "2/119"]], "degree": 6, "cells": 136, "candidates": 24}
+{"id": "A34-fixed", "ref": {"legacy": "REJECT"}, "status": "REJECT", "witness": [1, 1, "vertex", ["4208103/10000", "2587/20", "2856141/10000", "288759/1000"], ["open", "1/14", "1/6"]], "degree": 6, "cells": 16, "candidates": 4}
+{"id": "A35-fixed", "ref": {"legacy": "REJECT"}, "status": "REJECT", "witness": [-1, 1, "vertex", ["8378187/20000", "66933/500", "718281/2500", "71181/250"], ["open", "-1/4", "-1/27"]], "degree": 6, "cells": 137, "candidates": 24}
+{"id": "A35-bridge", "ref": {"legacy": "PASS"}, "status": "PASS", "degree": 6, "cells": 192, "candidates": 38}
+{"id": "S1-fixed", "ref": {"legacy": "PASS"}, "status": "PASS", "degree": 6, "cells": 192, "candidates": 38}
+{"id": "S1-near", "ref": {"legacy": "PASS"}, "status": "PASS", "degree": 6, "cells": 192, "candidates": 38}
+{"id": "S1-bridge", "ref": {"legacy": "PASS"}, "status": "PASS", "degree": 6, "cells": 192, "candidates": 38}
+{"id": "S2-fixed", "ref": {"legacy": "REJECT"}, "status": "REJECT", "witness": [1, 1, "vertex", ["1999/5", "199/2", "1998/5", "303"], ["open", "-1/4", "1/77"]], "degree": 6, "cells": 2, "candidates": 1}
+{"id": "S2-near", "ref": {"legacy": "PASS"}, "status": "PASS", "degree": 6, "cells": 164, "candidates": 38}
+{"id": "S3-fixed", "ref": {"legacy": "PASS"}, "status": "PASS", "degree": 6, "cells": 138, "candidates": 38}
+{"id": "S3-near", "ref": {"legacy": "PASS"}, "status": "PASS", "degree": 6, "cells": 138, "candidates": 38}
+{"id": "D1-fixed", "ref": {"legacy": "PASS"}, "status": "PASS", "degree": 6, "cells": 218, "candidates": 38}
+{"id": "D1-near", "ref": {"legacy": "REJECT"}, "status": "REJECT", "witness": [1, -1, "vertex", ["37981/400", "603/20", "13013/125", "297/5"], ["open", "1/25", "1/21"]], "degree": 6, "cells": 36, "candidates": 9}
+{"id": "D1-bridge", "ref": {"legacy": "PASS"}, "status": "PASS", "degree": 6, "cells": 218, "candidates": 38}
+{"id": "stress-0-0894-near", "ref": {"legacy": "REJECT"}, "status": "REJECT", "witness": [1, -1, "vertex", ["24862751/25000000", "1850609/50000000", "14607931/12500000", "951547/4000000"], ["open", "1/37", "1/34"]], "degree": 6, "cells": 10, "candidates": 9}
+{"id": "stress-1-0750-near", "ref": {"legacy": "PASS"}, "status": "PASS", "degree": 6, "cells": 98, "candidates": 38}
+{"id": "stress-2-0665-near", "ref": {"legacy": "PASS"}, "status": "PASS", "degree": 6, "cells": 148, "candidates": 38}
+{"id": "stress-3-0560-near", "ref": {"legacy": "PASS"}, "status": "PASS", "degree": 6, "cells": 150, "candidates": 38}
+{"id": "stress-3-0639-near", "ref": {"legacy": "REJECT"}, "status": "REJECT", "witness": [1, -1, "vertex", ["49970161/50000000", "22076959/100000000", "10964751/10000000", "31798151/100000000"], ["open", "-1/10241", "1/4097"]], "degree": 6, "cells": 27, "candidates": 9}
+{"id": "V6-below-vertices", "ref": {"legacy": "REJECT"}, "status": "REJECT", "witness": [1, -1, "vertex", ["1", "1/1000000000000", "6151/6250", "709/4000"], ["open", "-1", "1"]], "degree": 6, "cells": 7, "candidates": 7}
+{"id": "V6-edge-only-violation", "ref": {"legacy": "REJECT"}, "status": "REJECT", "witness": [1, -1, "rocker", ["1", "1/1000000000000"], ["open", "-1", "1"]], "degree": 6, "cells": 48, "candidates": 18}
+{"id": "V6-above-edge", "ref": {"legacy": "PASS"}, "status": "PASS", "degree": 6, "cells": 98, "candidates": 38}
+{"id": "G001", "ref": {"whole": "REJECT", "reduced": "REJECT"}, "status": "REJECT", "witness": [1, 1, "vertex", ["10057", "2774097/2500", "13035273/2500", "60145207/10000"], ["open", "4/5", "1"]], "degree": 6, "cells": 7, "candidates": 3}
+{"id": "G007", "ref": {"whole": "REJECT", "reduced": "REJECT"}, "status": "REJECT", "witness": [-1, 1, "vertex", ["10035", "6137851/10000", "98025679/20000", "29129801/5000"], ["open", "-4/19", "-1/5"]], "degree": 6, "cells": 83, "candidates": 22}
+{"id": "G013", "ref": {"whole": "REJECT", "reduced": "REJECT"}, "status": "REJECT", "witness": [-1, 1, "vertex", ["60029/6", "1512071/1250", "46844673/10000", "65678977/10000"], ["open", "-1/27", "1/28"]], "degree": 6, "cells": 96, "candidates": 22}
+{"id": "G019", "ref": {"whole": "PASS", "reduced": "PASS"}, "status": "PASS", "degree": 6, "cells": 140, "candidates": 38}
+{"id": "G025", "ref": {"whole": "PASS", "reduced": "PASS"}, "status": "PASS", "degree": 6, "cells": 136, "candidates": 38}
+{"id": "G031", "ref": {"whole": "PASS", "reduced": "PASS"}, "status": "PASS", "degree": 6, "cells": 142, "candidates": 38}
+{"id": "G037", "ref": {"whole": "REJECT", "reduced": "REJECT"}, "status": "REJECT", "witness": [-1, 1, "vertex", ["10091", "703539/1000", "52032159/10000", "1496259/200"], ["open", "-1/3", "-1/6"]], "degree": 6, "cells": 99, "candidates": 22}
+{"id": "G043", "ref": {"whole": "PASS", "reduced": "PASS"}, "status": "PASS", "degree": 6, "cells": 136, "candidates": 38}
+{"id": "G049", "ref": {"whole": "PASS", "reduced": "PASS"}, "status": "PASS", "degree": 6, "cells": 146, "candidates": 38}
+{"id": "G055", "ref": {"whole": "REJECT", "reduced": "REJECT"}, "status": "REJECT", "witness": [1, 1, "vertex", ["10079", "1775859/2000", "3512034/625", "27352197/5000"], ["open", "-1", "1/10"]], "degree": 6, "cells": 5, "candidates": 3}
+{"id": "G061", "ref": {"whole": "PASS", "reduced": "PASS"}, "status": "PASS", "degree": 6, "cells": 140, "candidates": 38}
+{"id": "G067", "ref": {"whole": "REJECT", "reduced": "REJECT"}, "status": "REJECT", "witness": [-1, 1, "vertex", ["60043/6", "4741369/3750", "171144341/30000", "14069241/2500"], ["open", "-1/6", "-1/11"]], "degree": 6, "cells": 93, "candidates": 22}
+{"id": "G073", "ref": {"whole": "REJECT", "reduced": "REJECT"}, "status": "REJECT", "witness": [1, 1, "vertex", ["10060", "294721/250", "1497461/250", "727608/125"], ["open", "5/6", "1"]], "degree": 6, "cells": 7, "candidates": 3}
+{"id": "G079", "ref": {"whole": "PASS", "reduced": "PASS"}, "status": "PASS", "degree": 6, "cells": 136, "candidates": 38}
+{"id": "G085", "ref": {"whole": "REJECT", "reduced": "REJECT"}, "status": "REJECT", "witness": [-1, 1, "vertex", ["30043/3", "1531229/2500", "42074041/7500", "27615447/5000"], ["open", "-1/4", "-1/5"]], "degree": 6, "cells": 93, "candidates": 24}
+{"id": "G091", "ref": {"whole": "PASS", "reduced": "PASS"}, "status": "PASS", "degree": 6, "cells": 176, "candidates": 38}
+{"id": "G097", "ref": {"whole": "PASS", "reduced": "PASS"}, "status": "PASS", "degree": 6, "cells": 168, "candidates": 38}
+{"id": "G103", "ref": {"whole": "PASS", "reduced": "PASS"}, "status": "PASS", "degree": 6, "cells": 176, "candidates": 38}
+{"id": "G109", "ref": {"whole": "REJECT", "reduced": "REJECT"}, "status": "REJECT", "witness": [1, 1, "vertex", ["9966", "6124107/5000", "60628161/2500", "79875657/5000"], ["open", "-1", "1/14"]], "degree": 6, "cells": 1, "candidates": 1}
+{"id": "G115", "ref": {"whole": "REJECT", "reduced": "REJECT"}, "status": "REJECT", "witness": [1, 1, "vertex", ["50029/5", "3415077/2500", "1222640457/50000", "200466203/12500"], ["open", "-1/7", "1/16"]], "degree": 6, "cells": 8, "candidates": 4}
+{"id": "G121", "ref": {"whole": "PASS", "reduced": "PASS"}, "status": "PASS", "degree": 6, "cells": 146, "candidates": 38}
+{"id": "G127", "ref": {"whole": "REJECT", "reduced": "REJECT"}, "status": "REJECT", "witness": [1, 1, "vertex", ["10065", "554373/1000", "6419997/1000", "9778027/2000"], ["open", "-1", "1/6"]], "degree": 6, "cells": 5, "candidates": 3}
+{"id": "G133", "ref": {"whole": "REJECT", "reduced": "REJECT"}, "status": "REJECT", "witness": [1, 1, "vertex", ["49972/5", "3135743/3125", "149503731/6250", "19605429/1250"], ["open", "-1", "1/12"]], "degree": 6, "cells": 1, "candidates": 1}
+{"id": "G139", "ref": {"whole": "REJECT", "reduced": "REJECT"}, "status": "REJECT", "witness": [1, 1, "vertex", ["29953/3", "3972449/3750", "61800749/2500", "17174941/1000"], ["open", "-1", "1/12"]], "degree": 6, "cells": 1, "candidates": 1}
+{"id": "G145", "ref": {"whole": "REJECT", "reduced": "REJECT"}, "status": "REJECT", "witness": [1, 1, "vertex", ["10091", "2586249/5000", "15943581/2000", "11286351/2000"], ["open", "-1", "1/6"]], "degree": 6, "cells": 9, "candidates": 3}
+{"id": "G151", "ref": {"whole": "REJECT", "reduced": "REJECT"}, "status": "REJECT", "witness": [1, 1, "vertex", ["50022/5", "21715441/25000", "13136942/625", "88363863/6250"], ["open", "-1/3", "1/10"]], "degree": 6, "cells": 8, "candidates": 4}
+{"id": "G157", "ref": {"whole": "REJECT", "reduced": "REJECT"}, "status": "REJECT", "witness": [1, 1, "vertex", ["10012", "431046/625", "2055056/125", "6783492/625"], ["open", "-1/7", "1/8"]], "degree": 6, "cells": 8, "candidates": 4}
+{"id": "G163", "ref": {"whole": "REJECT", "reduced": "REJECT"}, "status": "REJECT", "witness": [-1, 1, "vertex", ["10045", "1889459/1000", "9949027/2000", "3545971/500"], ["open", "-1/3", "-1/15"]], "degree": 6, "cells": 119, "candidates": 22}
+{"id": "G169", "ref": {"whole": "PASS", "reduced": "PASS"}, "status": "PASS", "degree": 6, "cells": 180, "candidates": 38}
+{"id": "G175", "ref": {"whole": "REJECT", "reduced": "REJECT"}, "status": "REJECT", "witness": [-1, 1, "vertex", ["30040/3", "359199/125", "453662/75", "872464/125"], ["open", "-1/5", "-1/22"]], "degree": 6, "cells": 129, "candidates": 22}
+{"id": "G181", "ref": {"whole": "REJECT", "reduced": "REJECT"}, "status": "REJECT", "witness": [1, 1, "vertex", ["9953", "13466409/5000", "30884159/2500", "187949229/10000"], ["open", "-1/2", "1/38"]], "degree": 6, "cells": 2, "candidates": 1}
+{"id": "G187", "ref": {"whole": "REJECT", "reduced": "REJECT"}, "status": "REJECT", "witness": [-1, 1, "vertex", ["10084", "24454441/12500", "72014457/12500", "1323887/200"], ["open", "-1/3", "-1/16"]], "degree": 6, "cells": 119, "candidates": 22}
+{"id": "G193", "ref": {"whole": "REJECT", "reduced": "REJECT"}, "status": "REJECT", "witness": [1, 1, "vertex", ["59917/6", "42080857/15000", "7509167/600", "188138697/10000"], ["open", "-2/3", "1/40"]], "degree": 6, "cells": 2, "candidates": 1}
+{"id": "G199", "ref": {"whole": "REJECT", "reduced": "REJECT"}, "status": "REJECT", "witness": [1, 1, "vertex", ["9945", "3860649/2000", "13244751/1000", "38536793/2000"], ["open", "-7/8", "1/25"]], "degree": 6, "cells": 2, "candidates": 1}
+{"id": "G205", "ref": {"whole": "PASS", "reduced": "PASS"}, "status": "PASS", "degree": 6, "cells": 196, "candidates": 38}
+{"id": "G211", "ref": {"whole": "PASS", "reduced": "UNKNOWN"}, "status": "PASS", "degree": 6, "cells": 188, "candidates": 38}
+{"id": "G217", "ref": {"whole": "REJECT", "reduced": "REJECT"}, "status": "REJECT", "witness": [1, 1, "vertex", ["10086", "1055841/625", "29290913/5000", "3008899/500"], ["open", "-1", "-2/3"]], "degree": 6, "cells": 7, "candidates": 3}
+{"id": "G223", "ref": {"whole": "PASS", "reduced": "PASS"}, "status": "PASS", "degree": 6, "cells": 182, "candidates": 38}
+{"id": "G229", "ref": {"whole": "REJECT", "reduced": "REJECT"}, "status": "REJECT", "witness": [-1, 1, "vertex", ["20029/2", "5512839/2500", "31378737/5000", "30660909/5000"], ["open", "-1/4", "-1/18"]], "degree": 6, "cells": 125, "candidates": 22}
+{"id": "G235", "ref": {"whole": "REJECT", "reduced": "REJECT"}, "status": "REJECT", "witness": [1, 1, "vertex", ["10090", "984063/500", "6454383/1000", "3239579/500"], ["open", "1/4", "1"]], "degree": 6, "cells": 11, "candidates": 3}
+{"id": "G241", "ref": {"whole": "PASS", "reduced": "PASS"}, "status": "PASS", "degree": 6, "cells": 168, "candidates": 38}
+{"id": "G247", "ref": {"whole": "UNKNOWN", "reduced": "UNKNOWN"}, "status": "PASS", "degree": 6, "cells": 182, "candidates": 38}
+{"id": "G253", "ref": {"whole": "UNKNOWN", "reduced": "UNKNOWN"}, "status": "PASS", "degree": 6, "cells": 176, "candidates": 38}
+{"id": "G259", "ref": {"whole": "PASS", "reduced": "PASS"}, "status": "PASS", "degree": 6, "cells": 168, "candidates": 38}
+{"id": "G265", "ref": {"whole": "PASS", "reduced": "PASS"}, "status": "PASS", "degree": 6, "cells": 182, "candidates": 38}
+{"id": "G271", "ref": {"whole": "REJECT", "reduced": "REJECT"}, "status": "REJECT", "witness": [1, 1, "vertex", ["9966", "3154239/1250", "102585021/5000", "33779461/2500"], ["open", "-1/2", "1/34"]], "degree": 6, "cells": 2, "candidates": 1}
+{"id": "G277", "ref": {"whole": "REJECT", "reduced": "REJECT"}, "status": "REJECT", "witness": [1, 1, "vertex", ["99947/10", "127632319/50000", "209871753/10000", "1382032089/100000"], ["open", "-20/21", "1/35"]], "degree": 6, "cells": 2, "candidates": 1}
+{"id": "G283", "ref": {"whole": "REJECT", "reduced": "REJECT"}, "status": "REJECT", "witness": [1, 1, "vertex", ["29960/3", "804188/375", "2841652/125", "1927296/125"], ["open", "-1", "1/28"]], "degree": 6, "cells": 1, "candidates": 1}
+{"id": "G289", "ref": {"whole": "REJECT", "reduced": "REJECT"}, "status": "REJECT", "witness": [1, 1, "vertex", ["9968", "1591142/625", "15287174/625", "11228316/625"], ["open", "-1/2", "1/35"]], "degree": 6, "cells": 2, "candidates": 1}
+{"id": "G295", "ref": {"whole": "PASS", "reduced": "PASS"}, "status": "PASS", "degree": 6, "cells": 136, "candidates": 38}
+{"id": "G301", "ref": {"whole": "REJECT", "reduced": "REJECT"}, "status": "REJECT", "witness": [1, 1, "vertex", ["19985/2", "1815537/1000", "43488669/2000", "5804001/400"], ["open", "-1/2", "1/23"]], "degree": 6, "cells": 2, "candidates": 1}
+{"id": "G307", "ref": {"whole": "REJECT", "reduced": "REJECT"}, "status": "REJECT", "witness": [1, 1, "vertex", ["9912", "3163167/1250", "7623567/625", "10823163/1250"], ["open", "-1/3", "1/35"]], "degree": 6, "cells": 3, "candidates": 1}
+{"id": "G313", "ref": {"whole": "PASS", "reduced": "PASS"}, "status": "PASS", "degree": 6, "cells": 174, "candidates": 38}
+{"id": "G319", "ref": {"whole": "PASS", "reduced": "PASS"}, "status": "PASS", "degree": 6, "cells": 178, "candidates": 38}
+{"id": "G325", "ref": {"whole": "REJECT", "reduced": "REJECT"}, "status": "REJECT", "witness": [1, 1, "vertex", ["9940", "435869/100", "289751/25", "4240793/250"], ["open", "-1/2", "1/97"]], "degree": 6, "cells": 2, "candidates": 1}
+{"id": "G331", "ref": {"whole": "UNKNOWN", "reduced": "UNKNOWN"}, "status": "PASS", "degree": 6, "cells": 212, "candidates": 38}
+{"id": "G337", "ref": {"whole": "REJECT", "reduced": "REJECT"}, "status": "REJECT", "witness": [-1, 1, "vertex", ["10010", "101592/25", "751494/125", "4085837/500"], ["open", "-1/11", "-1/28"]], "degree": 6, "cells": 147, "candidates": 22}
+{"id": "G343", "ref": {"whole": "UNKNOWN", "reduced": "UNKNOWN"}, "status": "PASS", "degree": 6, "cells": 228, "candidates": 38}
+{"id": "G349", "ref": {"whole": "REJECT", "reduced": "REJECT"}, "status": "REJECT", "witness": [1, 1, "vertex", ["99913/10", "4972891/1250", "260872843/20000", "467106029/25000"], ["open", "-1/7", "1/66"]], "degree": 6, "cells": 4, "candidates": 2}
+{"id": "G355", "ref": {"whole": "REJECT", "reduced": "REJECT"}, "status": "REJECT", "witness": [1, 1, "vertex", ["9990", "868263/250", "6018439/500", "8982071/500"], ["open", "-1/3", "1/54"]], "degree": 6, "cells": 2, "candidates": 1}
+{"id": "G361", "ref": {"whole": "REJECT", "reduced": "REJECT"}, "status": "REJECT", "witness": [1, 1, "vertex", ["9969", "20027721/5000", "144979167/10000", "182353549/10000"], ["open", "-1/10", "1/68"]], "degree": 6, "cells": 2, "candidates": 1}
+{"id": "G367", "ref": {"whole": "UNKNOWN", "reduced": "UNKNOWN"}, "status": "PASS", "degree": 6, "cells": 192, "candidates": 38}
+{"id": "G373", "ref": {"whole": "REJECT", "reduced": "REJECT"}, "status": "REJECT", "witness": [1, 1, "vertex", ["59951/6", "61414969/15000", "61369599/5000", "160090619/10000"], ["open", "-1/10", "35/5891"]], "degree": 6, "cells": 4, "candidates": 2}
+{"id": "G379", "ref": {"whole": "REJECT", "reduced": "REJECT"}, "status": "REJECT", "witness": [1, 1, "vertex", ["10069", "36158771/10000", "70083067/10000", "34506463/5000"], ["open", "-1/18", "1/58"]], "degree": 6, "cells": 11, "candidates": 4}
+{"id": "G385", "ref": {"whole": "REJECT", "reduced": "REJECT"}, "status": "REJECT", "witness": [-1, 1, "vertex", ["50034/5", "3722467/1000", "172907343/25000", "17363619/2500"], ["open", "-1/8", "-1/27"]], "degree": 6, "cells": 131, "candidates": 22}
+{"id": "G391", "ref": {"whole": "UNKNOWN", "reduced": "UNKNOWN"}, "status": "PASS", "degree": 6, "cells": 194, "candidates": 38}
+{"id": "G397", "ref": {"whole": "REJECT", "reduced": "REJECT"}, "status": "REJECT", "witness": [1, 1, "vertex", ["10065", "6515373/2000", "14026233/2000", "1825791/250"], ["open", "1/7", "1/3"]], "degree": 6, "cells": 11, "candidates": 4}
+{"id": "G403", "ref": {"whole": "PASS", "reduced": "UNKNOWN"}, "status": "PASS", "degree": 6, "cells": 192, "candidates": 38}
+{"id": "G409", "ref": {"whole": "UNKNOWN", "reduced": "UNKNOWN"}, "status": "PASS", "degree": 6, "cells": 192, "candidates": 38}
+{"id": "G415", "ref": {"whole": "REJECT", "reduced": "REJECT"}, "status": "REJECT", "witness": [1, 1, "vertex", ["9908", "958599/250", "20947989/2500", "21846657/2500"], ["open", "-1/10", "1/64"]], "degree": 6, "cells": 2, "candidates": 1}
+{"id": "G421", "ref": {"whole": "PASS", "reduced": "UNKNOWN"}, "status": "PASS", "degree": 6, "cells": 196, "candidates": 38}
+{"id": "G427", "ref": {"whole": "UNKNOWN", "reduced": "UNKNOWN"}, "status": "PASS", "degree": 6, "cells": 184, "candidates": 38}
+{"id": "G433", "ref": {"whole": "REJECT", "reduced": "REJECT"}, "status": "REJECT", "witness": [1, 1, "vertex", ["9916", "11976049/2500", "22164739/2500", "3915113/625"], ["open", "-1/6", "1/97"]], "degree": 6, "cells": 4, "candidates": 1}
+{"id": "G439", "ref": {"whole": "REJECT", "reduced": "REJECT"}, "status": "REJECT", "witness": [1, 1, "vertex", ["9998", "804839/250", "99845027/5000", "6663801/500"], ["open", "-1/10", "1/48"]], "degree": 6, "cells": 2, "candidates": 1}
+{"id": "G445", "ref": {"whole": "REJECT", "reduced": "REJECT"}, "status": "REJECT", "witness": [1, 1, "vertex", ["9989", "32357/10", "12657093/500", "94887149/5000"], ["open", "-1", "1/49"]], "degree": 6, "cells": 1, "candidates": 1}
+{"id": "G451", "ref": {"whole": "REJECT", "reduced": "REJECT"}, "status": "REJECT", "witness": [1, 1, "vertex", ["9964", "8711027/2500", "7869069/500", "25810083/2500"], ["open", "-1/5", "1/54"]], "degree": 6, "cells": 2, "candidates": 1}
+{"id": "G457", "ref": {"whole": "REJECT", "reduced": "REJECT"}, "status": "REJECT", "witness": [1, 1, "vertex", ["9995", "7174411/2000", "39698141/2000", "2872893/200"], ["open", "-1/4", "1/56"]], "degree": 6, "cells": 2, "candidates": 1}
+{"id": "G463", "ref": {"whole": "REJECT", "reduced": "REJECT"}, "status": "REJECT", "witness": [1, 1, "vertex", ["59947/6", "11852971/2500", "392096071/30000", "87772743/10000"], ["open", "-1/5", "1/97"]], "degree": 6, "cells": 3, "candidates": 1}
+{"id": "G469", "ref": {"whole": "REJECT", "reduced": "REJECT"}, "status": "REJECT", "witness": [1, 1, "vertex", ["9943", "43222221/10000", "457378/25", "159373279/10000"], ["open", "-9/14", "1/77"]], "degree": 6, "cells": 3, "candidates": 1}
+{"id": "G475", "ref": {"whole": "UNKNOWN", "reduced": "UNKNOWN"}, "status": "PASS", "degree": 6, "cells": 174, "candidates": 38}
+{"id": "G481", "ref": {"whole": "PASS", "reduced": "PASS"}, "status": "PASS", "degree": 6, "cells": 182, "candidates": 38}
+{"id": "G004", "ref": {"asymmetric": "REJECT"}, "status": "REJECT", "witness": [-1, 1, "vertex", ["10023", "5442489/10000", "44706937/10000", "61967147/10000"], ["open", "-1/8", "1/8"]], "degree": 6, "cells": 88, "candidates": 24}
+{"id": "G022", "ref": {"asymmetric": "REJECT"}, "status": "REJECT", "witness": [1, 1, "vertex", ["10089", "227953/250", "12299551/2500", "33964997/5000"], ["open", "3/4", "1"]], "degree": 6, "cells": 7, "candidates": 3}
+{"id": "G040", "ref": {"asymmetric": "PASS"}, "status": "PASS", "degree": 6, "cells": 140, "candidates": 38}
+{"id": "G058", "ref": {"asymmetric": "REJECT"}, "status": "REJECT", "witness": [-1, 1, "vertex", ["10049", "12767133/10000", "11533209/2000", "28629027/5000"], ["open", "-1/2", "-1/11"]], "degree": 6, "cells": 91, "candidates": 22}
+{"id": "G076", "ref": {"asymmetric": "PASS"}, "status": "PASS", "degree": 6, "cells": 140, "candidates": 38}
+{"id": "G094", "ref": {"asymmetric": "PASS"}, "status": "PASS", "degree": 6, "cells": 176, "candidates": 38}
+{"id": "G112", "ref": {"asymmetric": "REJECT"}, "status": "REJECT", "witness": [1, 1, "vertex", ["10094", "510159/1000", "3610737/625", "1223391/250"], ["open", "-1", "1/6"]], "degree": 6, "cells": 9, "candidates": 3}
+{"id": "G130", "ref": {"asymmetric": "REJECT"}, "status": "REJECT", "witness": [1, 1, "vertex", ["9929", "7337531/10000", "58948473/2500", "155425743/10000"], ["open", "-1", "1/8"]], "degree": 6, "cells": 1, "candidates": 1}
+{"id": "G148", "ref": {"asymmetric": "PASS"}, "status": "PASS", "degree": 6, "cells": 136, "candidates": 38}
+{"id": "G166", "ref": {"asymmetric": "REJECT"}, "status": "REJECT", "witness": [-1, 1, "vertex", ["10050", "196811/100", "1026243/200", "278799/40"], ["open", "-1/3", "-1/16"]], "degree": 6, "cells": 121, "candidates": 22}
+{"id": "G184", "ref": {"asymmetric": "PASS"}, "status": "PASS", "degree": 6, "cells": 176, "candidates": 38}
+{"id": "G202", "ref": {"asymmetric": "PASS"}, "status": "PASS", "degree": 6, "cells": 176, "candidates": 38}
+{"id": "G220", "ref": {"asymmetric": "REJECT"}, "status": "REJECT", "witness": [-1, 1, "vertex", ["10038", "14290489/5000", "16193231/2500", "6609787/1000"], ["open", "-1/5", "-1/22"]], "degree": 6, "cells": 125, "candidates": 22}
+{"id": "G238", "ref": {"asymmetric": "REJECT"}, "status": "REJECT", "witness": [-1, 1, "vertex", ["10040", "439983/250", "752727/125", "772398/125"], ["open", "-1/7", "-1/14"]], "degree": 6, "cells": 115, "candidates": 22}
+{"id": "G256", "ref": {"asymmetric": "PASS"}, "status": "PASS", "degree": 6, "cells": 176, "candidates": 38}
+{"id": "G274", "ref": {"asymmetric": "REJECT"}, "status": "REJECT", "witness": [1, 1, "vertex", ["9938", "13808851/5000", "10698257/500", "9221823/625"], ["open", "-1", "1/39"]], "degree": 6, "cells": 1, "candidates": 1}
+{"id": "G292", "ref": {"asymmetric": "REJECT"}, "status": "REJECT", "witness": [1, 1, "vertex", ["10067", "4340721/2000", "36146187/5000", "13836669/2500"], ["open", "1/2", "1"]], "degree": 6, "cells": 11, "candidates": 3}
+{"id": "G310", "ref": {"asymmetric": "REJECT"}, "status": "REJECT", "witness": [1, 1, "vertex", ["9975", "63042/25", "4801167/200", "7734087/400"], ["open", "-1/3", "1/34"]], "degree": 6, "cells": 2, "candidates": 1}
+{"id": "G328", "ref": {"asymmetric": "REJECT"}, "status": "REJECT", "witness": [1, 1, "vertex", ["9978", "11339997/2500", "2559357/250", "19337449/1250"], ["open", "-1/4", "1/97"]], "degree": 6, "cells": 2, "candidates": 1}
+{"id": "G346", "ref": {"asymmetric": "REJECT"}, "status": "REJECT", "witness": [1, 1, "vertex", ["9958", "20428837/5000", "1209897/100", "86115171/5000"], ["open", "-1/2", "1/70"]], "degree": 6, "cells": 2, "candidates": 1}
+{"id": "G364", "ref": {"asymmetric": "PASS"}, "status": "PASS", "degree": 6, "cells": 194, "candidates": 38}
+{"id": "G382", "ref": {"asymmetric": "REJECT"}, "status": "REJECT", "witness": [1, 1, "vertex", ["10075", "782487/200", "1396249/200", "288951/40"], ["open", "-1/5", "1/65"]], "degree": 6, "cells": 10, "candidates": 4}
+{"id": "G400", "ref": {"asymmetric": "REJECT"}, "status": "REJECT", "witness": [1, 1, "vertex", ["10066", "9243587/2500", "4554739/625", "36997583/5000"], ["open", "-1/8", "1/59"]], "degree": 6, "cells": 10, "candidates": 4}
+{"id": "G418", "ref": {"asymmetric": "REJECT"}, "status": "REJECT", "witness": [1, 1, "vertex", ["10084", "8559987/2500", "1861729/250", "1948733/250"], ["open", "-1/4", "1/53"]], "degree": 6, "cells": 8, "candidates": 4}
+{"id": "G436", "ref": {"asymmetric": "REJECT"}, "status": "REJECT", "witness": [1, 1, "vertex", ["9972", "2114064/625", "54713871/2500", "62675/4"], ["open", "-2/3", "1/52"]], "degree": 6, "cells": 2, "candidates": 1}
+{"id": "G454", "ref": {"asymmetric": "REJECT"}, "status": "REJECT", "witness": [1, 1, "vertex", ["9971", "5773209/1250", "160403477/10000", "112294713/10000"], ["open", "-1/3", "1/97"]], "degree": 6, "cells": 2, "candidates": 1}
+{"id": "G472", "ref": {"asymmetric": "REJECT"}, "status": "REJECT", "witness": [1, 1, "vertex", ["9942", "6009939/1250", "69052161/5000", "58472183/5000"], ["open", "-3/5", "-1/2"]], "degree": 6, "cells": 2, "candidates": 1}

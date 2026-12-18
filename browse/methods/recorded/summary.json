@@ -1,0 +1,274 @@
+{
+  "A09_centered_compatibility": {
+    "deg12": {
+      "status": "PASS",
+      "median": 1.72285085,
+      "low": 1.6774941,
+      "high": 2.053856,
+      "visits": null,
+      "unresolved": 0
+    },
+    "deg6": {
+      "status": "PASS",
+      "median": 0.8804916,
+      "low": 0.8579074,
+      "high": 1.0143066,
+      "visits": null,
+      "unresolved": 0
+    },
+    "whole": {
+      "status": "PASS",
+      "median": 0.04569185,
+      "low": 0.0444315,
+      "high": 0.0558621,
+      "visits": 36,
+      "unresolved": 0
+    },
+    "reduced": {
+      "status": "PASS",
+      "median": 0.07626015,
+      "low": 0.0752977,
+      "high": 0.0795896,
+      "visits": 46,
+      "unresolved": 0
+    }
+  },
+  "S1-near": {
+    "deg12": {
+      "status": "PASS",
+      "median": 3.32631065,
+      "low": 3.254306,
+      "high": 3.4444676,
+      "visits": null,
+      "unresolved": 0
+    },
+    "deg6": {
+      "status": "PASS",
+      "median": 1.55917885,
+      "low": 1.4767444,
+      "high": 1.6084352,
+      "visits": null,
+      "unresolved": 0
+    },
+    "whole": {
+      "status": "PASS",
+      "median": 0.3730504,
+      "low": 0.3582671,
+      "high": 0.4256361,
+      "visits": 278,
+      "unresolved": 0
+    },
+    "reduced": {
+      "status": "PASS",
+      "median": 0.6542665999999999,
+      "low": 0.6140053,
+      "high": 0.7177064,
+      "visits": 296,
+      "unresolved": 0
+    }
+  },
+  "B04_scale_equality_only_coupler": {
+    "deg12": {
+      "status": "PASS",
+      "median": 1.1959942,
+      "low": 1.1561647,
+      "high": 1.3619865,
+      "visits": null,
+      "unresolved": 0
+    },
+    "deg6": {
+      "status": "PASS",
+      "median": 0.67266585,
+      "low": 0.6259906,
+      "high": 0.7307682,
+      "visits": null,
+      "unresolved": 0
+    },
+    "whole": {
+      "status": "UNKNOWN",
+      "median": 0.3132315,
+      "low": 0.3026771,
+      "high": 0.3371717,
+      "visits": 336,
+      "unresolved": 6
+    },
+    "reduced": {
+      "status": "UNKNOWN",
+      "median": 0.2050635,
+      "low": 0.1961625,
+      "high": 0.2190662,
+      "visits": 336,
+      "unresolved": 6
+    }
+  },
+  "A01-fixed": {
+    "deg12": {
+      "status": "REJECT",
+      "median": 2.11800425,
+      "low": 2.0654289,
+      "high": 2.1965662,
+      "visits": null,
+      "unresolved": 0
+    },
+    "deg6": {
+      "status": "REJECT",
+      "median": 0.9958968500000001,
+      "low": 0.9420598,
+      "high": 1.0052579,
+      "visits": null,
+      "unresolved": 0
+    },
+    "whole": {
+      "status": "REJECT",
+      "median": 0.01020855,
+      "low": 0.0100929,
+      "high": 0.0183256,
+      "visits": 0,
+      "unresolved": 0
+    },
+    "reduced": {
+      "status": "REJECT",
+      "median": 0.01370785,
+      "low": 0.0135389,
+      "high": 0.0157373,
+      "visits": 0,
+      "unresolved": 0
+    }
+  },
+  "A17-fixed": {
+    "deg12": {
+      "status": "PASS",
+      "median": 3.4766728000000002,
+      "low": 3.4222807,
+      "high": 3.6156989,
+      "visits": null,
+      "unresolved": 0
+    },
+    "deg6": {
+      "status": "PASS",
+      "median": 1.52757035,
+      "low": 1.4485339,
+      "high": 1.5745207,
+      "visits": null,
+      "unresolved": 0
+    },
+    "whole": {
+      "status": "PASS",
+      "median": 0.10798045,
+      "low": 0.1049923,
+      "high": 0.1196843,
+      "visits": 82,
+      "unresolved": 0
+    },
+    "reduced": {
+      "status": "PASS",
+      "median": 0.2555985,
+      "low": 0.2482451,
+      "high": 0.2657695,
+      "visits": 124,
+      "unresolved": 0
+    }
+  },
+  "Tatiekam-012": {
+    "deg12": {
+      "status": "PASS",
+      "median": 2.115406,
+      "low": 2.0547809,
+      "high": 2.1950414,
+      "visits": null,
+      "unresolved": 0
+    },
+    "deg6": {
+      "status": "PASS",
+      "median": 1.1693664,
+      "low": 1.1335761,
+      "high": 1.2030829,
+      "visits": null,
+      "unresolved": 0
+    },
+    "whole": {
+      "status": "PASS",
+      "median": 0.0966723,
+      "low": 0.0953115,
+      "high": 0.1053218,
+      "visits": 80,
+      "unresolved": 0
+    },
+    "reduced": {
+      "status": "PASS",
+      "median": 0.2272827,
+      "low": 0.2242556,
+      "high": 0.2275989,
+      "visits": 118,
+      "unresolved": 0
+    }
+  },
+  "Akhadkar-040": {
+    "deg12": {
+      "status": "PASS",
+      "median": 1.9283061,
+      "low": 1.8408307,
+      "high": 2.1538198,
+      "visits": null,
+      "unresolved": 0
+    },
+    "deg6": {
+      "status": "PASS",
+      "median": 1.0418676,
+      "low": 1.0118527,
+      "high": 1.102261,
+      "visits": null,
+      "unresolved": 0
+    },
+    "whole": {
+      "status": "PASS",
+      "median": 0.34624,
+      "low": 0.3413043,
+      "high": 0.3732473,
+      "visits": 282,
+      "unresolved": 0
+    },
+    "reduced": {
+      "status": "PASS",
+      "median": 0.6263697500000001,
+      "low": 0.6257073,
+      "high": 0.6488017,
+      "visits": 314,
+      "unresolved": 0
+    }
+  },
+  "V6-edge-only-violation": {
+    "deg12": {
+      "status": "REJECT",
+      "median": 1.7486214,
+      "low": 1.7114594,
+      "high": 1.8797955,
+      "visits": null,
+      "unresolved": 0
+    },
+    "deg6": {
+      "status": "REJECT",
+      "median": 0.7517770500000001,
+      "low": 0.7255043,
+      "high": 0.7711701,
+      "visits": null,
+      "unresolved": 0
+    },
+    "whole": {
+      "status": "UNKNOWN",
+      "median": 3.03460615,
+      "low": 2.9823567,
+      "high": 3.0687919,
+      "visits": 1024,
+      "unresolved": 520
+    },
+    "reduced": {
+      "status": "REJECT",
+      "median": 0.00274885,
+      "low": 0.0026028,
+      "high": 0.0033232,
+      "visits": 0,
+      "unresolved": 0
+    }
+  }
+}

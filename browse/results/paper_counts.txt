@@ -1,0 +1,11 @@
+D12 pairs in source order [56, 56, 56, 35, 56, 56, 56, 25] sum 396 cells 3647
+D8 pairs in source order [56, 56, 56, 35, 56, 56, 56, 25] sum 396 cells 3647
+D6 pairs in source order [56, 56, 56, 35, 56, 56, 56, 25] sum 396 cells 3647
+P6 pairs in source order [38, 38, 56, 24, 38, 38, 38, 18] sum 288 cells 2575
+O6 pairs in source order [38, 38, 56, 24, 38, 38, 38, 18] sum 288 cells 1145
+Sturm lists, lists, polynomials, groups [544, 560, 12954, 8700]
+grid, skipped, point failures, full, full passes [234375, 212603, 21759, 13, 9]
+survey, grid witnesses, subset, subset grid witnesses [486, 416, 91, 83]
+strict cycle gap bounds (rad) 2.95443e-9 3.08230e-9
+4D equality at pi, tau=1/21. Closed tests by gate count: {1: 64, 3: 24} certified leaves by bisection depth: {0: 160, 2: 8, 3: 8, 1: 26}
+certified leaves 202

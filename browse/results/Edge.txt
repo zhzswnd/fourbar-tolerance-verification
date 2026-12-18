@@ -1,0 +1,4 @@
+'FourBar.Edge.contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourBar.Edge.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourBar.Edge.nearest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourBar.Edge.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]

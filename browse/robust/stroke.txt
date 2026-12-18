@@ -1,0 +1,9 @@
+radial slack um 0.20386747222969281
+a,d 20 75 mdeg -6 39
+a,d 20 80 mdeg -181 -112
+a,d 20 85 mdeg -54 37
+a,d 65 120 mdeg -6 39
+a,d 65 125 mdeg -177 -116
+a,d 65 130 mdeg -47 30
+n, max upper (urad), below 174 urad 91 165.98989119257124 91
+n, max upper (urad), below 174 urad 486 929.2620388272409 434

@@ -1,0 +1,3 @@
+'FourBar.Window.allowance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourBar.Window.persistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourBar.Window.local_signs' depends on axioms: [propext, Classical.choice, Quot.sound]

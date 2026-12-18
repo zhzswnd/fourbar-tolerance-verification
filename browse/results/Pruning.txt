@@ -1,0 +1,5 @@
+'FourBar.R8.weighted_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourBar.R8.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourBar.R8.nearest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourBar.R8.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourBar.R8.transfer_floor' depends on axioms: [propext, Classical.choice, Quot.sound]

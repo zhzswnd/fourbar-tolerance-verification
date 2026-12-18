@@ -1,0 +1,550 @@
+{
+  "protocol": {
+    "case_count": 17,
+    "solver": "Z3 4.15.4.0, qfnra-nlsat (rational coefficients; no floating tolerances)",
+    "solver_timeout_ms": 10000,
+    "solver_process_limit_seconds": 20,
+    "v8_process_limit_seconds": 40,
+    "certificate_sqrt_dyadic_bits": 112,
+    "combination_rule": "retain each raw solver outcome, auxiliary exact certificate, and V8 result; a verified certificate or a determinate solver output gives a comparison, conflict is an error, no result stays UNKNOWN",
+    "design": "Purposefully constructed exact checks plus three locked V8 records. Not independent statistical draws. No additional tolerance-, phase- or precision-sensitivity sweep; the +/- flank probes are fixed parts of this design."
+  },
+  "cases": [
+    {
+      "id": "cycle-clear-accept",
+      "scope": "cycle",
+      "P": [
+        "5",
+        "1/2",
+        "6",
+        "5"
+      ],
+      "H": [
+        "1/20",
+        "1/50",
+        "1/20",
+        "1/20"
+      ],
+      "tau": "1/2",
+      "focus": "clean certified whole-cycle acceptance",
+      "construction_expectation": "ACCEPT",
+      "u": null,
+      "witness_probe": null,
+      "certificate_recipe": "global_arc",
+      "archived_id": null
+    },
+    {
+      "id": "cycle-moderate-clear-accept",
+      "scope": "cycle",
+      "P": [
+        "6",
+        "1",
+        "7",
+        "5"
+      ],
+      "H": [
+        "1/20",
+        "1/25",
+        "1/10",
+        "1/12"
+      ],
+      "tau": "3/5",
+      "focus": "a second aspect ratio; broad but nontrivial whole-cycle allowance",
+      "construction_expectation": "ACCEPT",
+      "u": null,
+      "witness_probe": null,
+      "certificate_recipe": "global_arc",
+      "archived_id": null
+    },
+    {
+      "id": "A17-fixed",
+      "scope": "cycle",
+      "P": [
+        "2162/5",
+        "396/5",
+        "2867/10",
+        "2867/10"
+      ],
+      "H": [
+        "1081/5000",
+        "99/250",
+        "2867/10000",
+        "2867/1000"
+      ],
+      "tau": "43634338953793946672680990306009549/5000000000000000000000000000000000000",
+      "focus": "one existing public nominal challenge; no expectation assigned; no new geometry source",
+      "construction_expectation": null,
+      "u": null,
+      "witness_probe": null,
+      "certificate_recipe": null,
+      "archived_id": "A17-fixed"
+    },
+    {
+      "id": "cycle-seam-witness",
+      "scope": "cycle",
+      "P": [
+        "24/5",
+        "7/5",
+        "6",
+        "5"
+      ],
+      "H": [
+        "1/40",
+        "1/40",
+        "28/13",
+        "1/40"
+      ],
+      "tau": "1/5",
+      "focus": "strict downward violation with explicit seam phase, unconstrained phase in solver",
+      "construction_expectation": "REJECT",
+      "u": null,
+      "witness_probe": {
+        "q": [
+          "24/5",
+          "7/5",
+          "8",
+          "5"
+        ],
+        "u": [
+          "0",
+          "1"
+        ]
+      },
+      "certificate_recipe": "point",
+      "archived_id": null
+    },
+    {
+      "id": "cycle-axial-upper",
+      "scope": "cycle",
+      "P": [
+        "9/2",
+        "1/2",
+        "6",
+        "5"
+      ],
+      "H": [
+        "9/10",
+        "1/10",
+        "2/5",
+        "1"
+      ],
+      "tau": "1/8",
+      "focus": "strict upward violation at opposite axial phase, unconstrained phase in solver",
+      "construction_expectation": "REJECT",
+      "u": null,
+      "witness_probe": {
+        "q": [
+          "27/5",
+          "3/5",
+          "28/5",
+          "6"
+        ],
+        "u": [
+          "-1",
+          "0"
+        ]
+      },
+      "certificate_recipe": "point",
+      "archived_id": null
+    },
+    {
+      "id": "V6-edge-only-violation",
+      "scope": "cycle",
+      "P": [
+        "50403/50000",
+        "1/500000000000",
+        "246039/250000",
+        "16813/62500"
+      ],
+      "H": [
+        "403/50000",
+        "1/1000000000000",
+        "1/250000",
+        "45879/500000"
+      ],
+      "tau": "897269025525208860709652716162769/40000000000000000000000000000000000",
+      "focus": "known near-threshold, extreme short crank; actual rocker edge above all vertices",
+      "construction_expectation": "REJECT",
+      "u": null,
+      "witness_probe": {
+        "q": [
+          "1",
+          "3e-12",
+          ".984160",
+          ".177280"
+        ],
+        "u": [
+          "1",
+          "0"
+        ]
+      },
+      "certificate_recipe": "point_and_global_vertices",
+      "archived_id": "V6-edge-only-violation"
+    },
+    {
+      "id": "V6-above-edge",
+      "scope": "cycle",
+      "P": [
+        "50403/50000",
+        "1/500000000000",
+        "246039/250000",
+        "16813/62500"
+      ],
+      "H": [
+        "403/50000",
+        "1/1000000000000",
+        "1/250000",
+        "45879/500000"
+      ],
+      "tau": "1401982956972023847946092429635791/62500000000000000000000000000000000",
+      "focus": "same archival geometry above edge; hard clean accept candidate; construction expectation from prior V8, not independent ground truth",
+      "construction_expectation": "ACCEPT",
+      "u": null,
+      "witness_probe": null,
+      "certificate_recipe": null,
+      "archived_id": "V6-above-edge"
+    },
+    {
+      "id": "cycle-narrow-component",
+      "scope": "cycle",
+      "P": [
+        "4",
+        "1",
+        "3",
+        "4"
+      ],
+      "H": [
+        "1/1000000000",
+        "1/1000000000",
+        "1",
+        "1/1000000000"
+      ],
+      "tau": "11371495/67108864",
+      "focus": "strict near-threshold at zero; flanking full-box fixed cases diagnose one connected violating component, not all components",
+      "construction_expectation": "REJECT",
+      "u": null,
+      "witness_probe": {
+        "q": [
+          "4",
+          "1",
+          "2",
+          "4"
+        ],
+        "u": [
+          "1",
+          "0"
+        ]
+      },
+      "certificate_recipe": "point",
+      "archived_id": null
+    },
+    {
+      "id": "cycle-near-regular-limit",
+      "scope": "cycle",
+      "P": [
+        "4",
+        "1",
+        "3001/1000",
+        "2"
+      ],
+      "H": [
+        "1/10000",
+        "1/10000",
+        "1/5000",
+        "1/10000"
+      ],
+      "tau": "1/1000",
+      "focus": "strictly positive but small triangle margin at near-fold axial input",
+      "construction_expectation": "REJECT",
+      "u": null,
+      "witness_probe": {
+        "q": [
+          "4.0001",
+          "1.0001",
+          "3.0008",
+          "1.9999"
+        ],
+        "u": [
+          "-1",
+          "0"
+        ]
+      },
+      "certificate_recipe": "point",
+      "archived_id": null
+    },
+    {
+      "id": "fixed-narrow-left",
+      "scope": "fixed",
+      "P": [
+        "4",
+        "1",
+        "3",
+        "4"
+      ],
+      "H": [
+        "1/1000000000",
+        "1/1000000000",
+        "1",
+        "1/1000000000"
+      ],
+      "tau": "11371495/67108864",
+      "focus": "left flank at t=-1/128, seeks acceptance at this phase",
+      "construction_expectation": "ACCEPT",
+      "u": [
+        "16383/16385",
+        "-256/16385"
+      ],
+      "witness_probe": null,
+      "certificate_recipe": "fixed_arc",
+      "archived_id": null
+    },
+    {
+      "id": "fixed-narrow-right",
+      "scope": "fixed",
+      "P": [
+        "4",
+        "1",
+        "3",
+        "4"
+      ],
+      "H": [
+        "1/1000000000",
+        "1/1000000000",
+        "1",
+        "1/1000000000"
+      ],
+      "tau": "11371495/67108864",
+      "focus": "right flank at t=1/128, seeks acceptance at this phase",
+      "construction_expectation": "ACCEPT",
+      "u": [
+        "16383/16385",
+        "256/16385"
+      ],
+      "witness_probe": null,
+      "certificate_recipe": "fixed_arc",
+      "archived_id": null
+    },
+    {
+      "id": "fixed-zero-equality",
+      "scope": "fixed",
+      "P": [
+        "11/2",
+        "1/2",
+        "6",
+        "5"
+      ],
+      "H": [
+        "9/10",
+        "1/10",
+        "2/5",
+        "1"
+      ],
+      "tau": "7/24",
+      "focus": "strict comparison: on threshold at theta=0; positive 4D widths, checks absence of any strict violation",
+      "construction_expectation": "ACCEPT",
+      "u": [
+        "1",
+        "0"
+      ],
+      "witness_probe": {
+        "q": [
+          "23/5",
+          "3/5",
+          "32/5",
+          "4"
+        ],
+        "u": [
+          "1",
+          "0"
+        ]
+      },
+      "certificate_recipe": "fixed_axial_equality",
+      "archived_id": null
+    },
+    {
+      "id": "fixed-zero-below-equality",
+      "scope": "fixed",
+      "P": [
+        "11/2",
+        "1/2",
+        "6",
+        "5"
+      ],
+      "H": [
+        "9/10",
+        "1/10",
+        "2/5",
+        "1"
+      ],
+      "tau": "57341/196608",
+      "focus": "same exact point now strictly below a tightened threshold",
+      "construction_expectation": "REJECT",
+      "u": [
+        "1",
+        "0"
+      ],
+      "witness_probe": {
+        "q": [
+          "23/5",
+          "3/5",
+          "32/5",
+          "4"
+        ],
+        "u": [
+          "1",
+          "0"
+        ]
+      },
+      "certificate_recipe": "point",
+      "archived_id": null
+    },
+    {
+      "id": "fixed-pi-equality",
+      "scope": "fixed",
+      "P": [
+        "9/2",
+        "1/2",
+        "6",
+        "5"
+      ],
+      "H": [
+        "9/10",
+        "1/10",
+        "2/5",
+        "1"
+      ],
+      "tau": "7/24",
+      "focus": "same axial construction on opposite input at theta=pi, rather than infinity",
+      "construction_expectation": "ACCEPT",
+      "u": [
+        "-1",
+        "0"
+      ],
+      "witness_probe": {
+        "q": [
+          "18/5",
+          "2/5",
+          "32/5",
+          "4"
+        ],
+        "u": [
+          "-1",
+          "0"
+        ]
+      },
+      "certificate_recipe": "fixed_axial_equality",
+      "archived_id": null
+    },
+    {
+      "id": "fixed-first-seam-down",
+      "scope": "fixed",
+      "P": [
+        "24/5",
+        "7/5",
+        "6",
+        "5"
+      ],
+      "H": [
+        "1/40",
+        "1/40",
+        "28/13",
+        "1/40"
+      ],
+      "tau": "1/5",
+      "focus": "theta=+pi/2 (two computation charts overlap), strict downward sign",
+      "construction_expectation": "REJECT",
+      "u": [
+        "0",
+        "1"
+      ],
+      "witness_probe": {
+        "q": [
+          "24/5",
+          "7/5",
+          "8",
+          "5"
+        ],
+        "u": [
+          "0",
+          "1"
+        ]
+      },
+      "certificate_recipe": "point",
+      "archived_id": null
+    },
+    {
+      "id": "fixed-second-seam-up",
+      "scope": "fixed",
+      "P": [
+        "24/5",
+        "7/5",
+        "6",
+        "5"
+      ],
+      "H": [
+        "1/40",
+        "1/40",
+        "28/13",
+        "1/40"
+      ],
+      "tau": "1/5",
+      "focus": "theta=-pi/2 (other seam), strict upward sign",
+      "construction_expectation": "REJECT",
+      "u": [
+        "0",
+        "-1"
+      ],
+      "witness_probe": {
+        "q": [
+          "24/5",
+          "7/5",
+          "50/13",
+          "5"
+        ],
+        "u": [
+          "0",
+          "-1"
+        ]
+      },
+      "certificate_recipe": "point",
+      "archived_id": null
+    },
+    {
+      "id": "fixed-crank-edge-only",
+      "scope": "fixed",
+      "P": [
+        "1",
+        "5749523/25000000",
+        "163692921/100000000",
+        "136108067/100000000"
+      ],
+      "H": [
+        "20089047/100000000",
+        "795439/4000000",
+        "2303493/50000000",
+        "24367/25000000"
+      ],
+      "tau": "123/1000",
+      "focus": "archival V7 stress geometry and phase; rational crank edge guess a=6/25, new exact rational allowance between old vertex and edge levels; nonindustrial wide crank tolerance",
+      "construction_expectation": "REJECT",
+      "u": [
+        "4577611587/5285770565",
+        "-2642885284/5285770565"
+      ],
+      "witness_probe": {
+        "q": [
+          ".79910953",
+          "6/25",
+          "1.68299907",
+          "1.36010599"
+        ],
+        "u": [
+          "4577611587/5285770565",
+          "-2642885284/5285770565"
+        ]
+      },
+      "certificate_recipe": "point_and_fixed_vertices",
+      "archived_id": "V7 stress-3-0560"
+    }
+  ]
+}

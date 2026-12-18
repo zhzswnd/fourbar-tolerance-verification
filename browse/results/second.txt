@@ -1,0 +1,2 @@
+Strict rejection at t=11/50 confirmed
+486 verified cycle certificates and 416 local witnesses

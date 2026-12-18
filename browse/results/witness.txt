@@ -1,0 +1,3 @@
+coupler pass 3283913/81920000 reject 262753/6553600 t 829/3776 cosine slack times 10^15 exceeds 262866
+proportional pass 2019443/2949120 reject 4038947/5898240 t 8467/47414 cosine slack times 10^15 exceeds 8551
+relative pass 16351/12800000 reject 13081/10240000 t 6275/10236163 cosine slack times 10^15 exceeds 5031160

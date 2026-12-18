@@ -1,0 +1,275 @@
+[
+  {
+    "id": "A01-fixed",
+    "A_series": true,
+    "equal": true,
+    "mono": true,
+    "both": true
+  },
+  {
+    "id": "A02-fixed",
+    "A_series": true,
+    "equal": true,
+    "mono": true,
+    "both": true
+  },
+  {
+    "id": "A03-fixed",
+    "A_series": true,
+    "equal": true,
+    "mono": true,
+    "both": true
+  },
+  {
+    "id": "A04-fixed",
+    "A_series": true,
+    "equal": true,
+    "mono": true,
+    "both": true
+  },
+  {
+    "id": "A05-fixed",
+    "A_series": true,
+    "equal": true,
+    "mono": true,
+    "both": true
+  },
+  {
+    "id": "A06-fixed",
+    "A_series": true,
+    "equal": true,
+    "mono": true,
+    "both": true
+  },
+  {
+    "id": "A07-fixed",
+    "A_series": true,
+    "equal": true,
+    "mono": true,
+    "both": true
+  },
+  {
+    "id": "A08-fixed",
+    "A_series": true,
+    "equal": true,
+    "mono": true,
+    "both": true
+  },
+  {
+    "id": "A09-fixed",
+    "A_series": true,
+    "equal": true,
+    "mono": true,
+    "both": true
+  },
+  {
+    "id": "A10-fixed",
+    "A_series": true,
+    "equal": true,
+    "mono": true,
+    "both": true
+  },
+  {
+    "id": "A11-fixed",
+    "A_series": true,
+    "equal": true,
+    "mono": true,
+    "both": true
+  },
+  {
+    "id": "A12-fixed",
+    "A_series": true,
+    "equal": true,
+    "mono": true,
+    "both": true
+  },
+  {
+    "id": "A13-fixed",
+    "A_series": true,
+    "equal": true,
+    "mono": true,
+    "both": true
+  },
+  {
+    "id": "A14-fixed",
+    "A_series": true,
+    "equal": true,
+    "mono": true,
+    "both": true
+  },
+  {
+    "id": "A15-fixed",
+    "A_series": true,
+    "equal": true,
+    "mono": true,
+    "both": true
+  },
+  {
+    "id": "A16-fixed",
+    "A_series": true,
+    "equal": true,
+    "mono": true,
+    "both": true
+  },
+  {
+    "id": "A17-fixed",
+    "A_series": true,
+    "equal": true,
+    "mono": true,
+    "both": true
+  },
+  {
+    "id": "A18-fixed",
+    "A_series": true,
+    "equal": true,
+    "mono": true,
+    "both": true
+  },
+  {
+    "id": "A19-fixed",
+    "A_series": true,
+    "equal": true,
+    "mono": true,
+    "both": true
+  },
+  {
+    "id": "A20-fixed",
+    "A_series": true,
+    "equal": true,
+    "mono": true,
+    "both": true
+  },
+  {
+    "id": "A21-fixed",
+    "A_series": true,
+    "equal": true,
+    "mono": true,
+    "both": true
+  },
+  {
+    "id": "A22-fixed",
+    "A_series": true,
+    "equal": true,
+    "mono": true,
+    "both": true
+  },
+  {
+    "id": "A23-fixed",
+    "A_series": true,
+    "equal": true,
+    "mono": true,
+    "both": true
+  },
+  {
+    "id": "A24-fixed",
+    "A_series": true,
+    "equal": true,
+    "mono": true,
+    "both": true
+  },
+  {
+    "id": "A25-fixed",
+    "A_series": true,
+    "equal": true,
+    "mono": true,
+    "both": true
+  },
+  {
+    "id": "A26-fixed",
+    "A_series": true,
+    "equal": true,
+    "mono": true,
+    "both": true
+  },
+  {
+    "id": "A27-fixed",
+    "A_series": true,
+    "equal": true,
+    "mono": true,
+    "both": true
+  },
+  {
+    "id": "A28-fixed",
+    "A_series": true,
+    "equal": true,
+    "mono": true,
+    "both": true
+  },
+  {
+    "id": "A29-fixed",
+    "A_series": true,
+    "equal": true,
+    "mono": true,
+    "both": true
+  },
+  {
+    "id": "A30-fixed",
+    "A_series": true,
+    "equal": true,
+    "mono": true,
+    "both": true
+  },
+  {
+    "id": "A31-fixed",
+    "A_series": true,
+    "equal": true,
+    "mono": true,
+    "both": true
+  },
+  {
+    "id": "A32-fixed",
+    "A_series": true,
+    "equal": true,
+    "mono": false,
+    "both": false
+  },
+  {
+    "id": "A33-fixed",
+    "A_series": true,
+    "equal": true,
+    "mono": false,
+    "both": false
+  },
+  {
+    "id": "A34-fixed",
+    "A_series": true,
+    "equal": true,
+    "mono": true,
+    "both": true
+  },
+  {
+    "id": "A35-fixed",
+    "A_series": true,
+    "equal": true,
+    "mono": false,
+    "both": false
+  },
+  {
+    "id": "S1-fixed",
+    "A_series": false,
+    "equal": false,
+    "mono": false,
+    "both": false
+  },
+  {
+    "id": "S2-fixed",
+    "A_series": false,
+    "equal": false,
+    "mono": false,
+    "both": false
+  },
+  {
+    "id": "S3-fixed",
+    "A_series": false,
+    "equal": true,
+    "mono": false,
+    "both": false
+  },
+  {
+    "id": "D1-fixed",
+    "A_series": false,
+    "equal": false,
+    "mono": true,
+    "both": false
+  }
+]

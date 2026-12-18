@@ -1,0 +1,6 @@
+'FourBar.R7.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourBar.R7.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourBar.R7.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourBar.R7.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourBar.R7.curvature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourBar.R7.penalty' depends on axioms: [propext, Classical.choice, Quot.sound]

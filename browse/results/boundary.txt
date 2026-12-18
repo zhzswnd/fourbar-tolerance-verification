@@ -1,0 +1,20 @@
+left Result(ok=True, witness=None, charts_checked=28, sign_cells=0, max_degree=0)
+right Result(ok=False, witness=(1, -1, 'vertex', (9, 3, 9, 9), '5/32'), charts_checked=11, sign_cells=0, max_degree=0)
+R,H Poly(144*x**2 + 64, x, domain='ZZ') Poly(25200*x**4 + 47200*x**2 + 15600, x, domain='ZZ')
+R,H Poly(144*x**2 + 64, x, domain='ZZ') Poly(25200*x**4 + 47200*x**2 + 15600, x, domain='ZZ')
+unique changing predicate: -1 vertex (9, 3, 9, 9) 1
+f,g Poly(414720*x**4 + 777600*x**3 + 2465280*x**2 + 432000*x + 875520, x, domain='ZZ') Poly(-25920*x**2 + 10368*x - 8640, x, domain='ZZ')
+content, primitive 2073600 Poly(-56124*x**6 + 47520*x**5 - 119255*x**4 + 93000*x**3 - 51154*x**2 + 26760*x - 2999, x, domain='ZZ')
+transformed Poly(15164141844736*x**6 + 73937620723456*x**5 + 141828049110976*x**4 + 131212066651264*x**3 + 54581564260976*x**2 + 4135872789360*x - 2288195108732, x, domain='ZZ')
+endpoint signs [-1, 1]
+changes Counter({0: 91, 1: 1}) violating candidates [(-1, 'vertex', (9, 3, 9, 9), [False, True])]
+monic reduction Poly(x**6 + 11*x**5 + 3*x**3 - 11*x**2 + 3*x + 8, x, modulus=23)
+Frobenius 1 Poly(-6*x**5 + 2*x**4 + 3*x**3 + 4*x**2 + 3*x - 1, x, modulus=23)
+Frobenius 2 Poly(5*x**5 - 8*x**4 - 8*x**3 - 9*x**2 + 10*x - 1, x, modulus=23)
+gcd Poly(1, x, modulus=23)
+Frobenius 3 Poly(-4*x**5 - 11*x**4 - 8*x**3 - 9*x**2 - 3*x - 10, x, modulus=23)
+gcd Poly(1, x, modulus=23)
+Frobenius 4 Poly(-x**5 - 5*x**4 - 11*x**3 - 3*x**2 + 2*x - 10, x, modulus=23)
+Frobenius 5 Poly(6*x**5 - x**4 + x**3 - 6*x**2 + 10*x + 11, x, modulus=23)
+Frobenius 6 Poly(x, x, modulus=23)
+PASS. The full-box fixed-phase acceptance changes at an irreducible degree-six root.

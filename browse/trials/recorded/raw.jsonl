@@ -1,0 +1,288 @@
+{"round": 0, "slot": 0, "id": "A09_centered_compatibility", "arm": "D12", "ns": 1939406700, "status": "PASS", "degree": 12, "cells": 392, "candidates": 56}
+{"round": 0, "slot": 1, "id": "A09_centered_compatibility", "arm": "D8", "ns": 1218493000, "status": "PASS", "degree": 8, "cells": 392, "candidates": 56}
+{"round": 0, "slot": 2, "id": "A09_centered_compatibility", "arm": "whole", "ns": 48470200, "status": "PASS", "visited": 36}
+{"round": 0, "slot": 3, "id": "A09_centered_compatibility", "arm": "D6", "ns": 936458100, "status": "PASS", "degree": 6, "cells": 392, "candidates": 56}
+{"round": 0, "slot": 4, "id": "A09_centered_compatibility", "arm": "O6", "ns": 604078600, "status": "PASS", "degree": 6, "cells": 114, "candidates": 38}
+{"round": 0, "slot": 5, "id": "A09_centered_compatibility", "arm": "P6", "ns": 615269500, "status": "PASS", "degree": 6, "cells": 266, "candidates": 38}
+{"round": 0, "slot": 0, "id": "S1-near", "arm": "D8", "ns": 2337798500, "status": "PASS", "degree": 8, "cells": 632, "candidates": 56}
+{"round": 0, "slot": 1, "id": "S1-near", "arm": "D6", "ns": 1665717100, "status": "PASS", "degree": 6, "cells": 632, "candidates": 56}
+{"round": 0, "slot": 2, "id": "S1-near", "arm": "D12", "ns": 3749721200, "status": "PASS", "degree": 12, "cells": 632, "candidates": 56}
+{"round": 0, "slot": 3, "id": "S1-near", "arm": "P6", "ns": 1033882700, "status": "PASS", "degree": 6, "cells": 422, "candidates": 38}
+{"round": 0, "slot": 4, "id": "S1-near", "arm": "whole", "ns": 398288500, "status": "PASS", "visited": 278}
+{"round": 0, "slot": 5, "id": "S1-near", "arm": "O6", "ns": 994065600, "status": "PASS", "degree": 6, "cells": 192, "candidates": 38}
+{"round": 0, "slot": 0, "id": "B04_scale_equality_only_coupler", "arm": "D6", "ns": 709780300, "status": "PASS", "degree": 6, "cells": 312, "candidates": 56}
+{"round": 0, "slot": 1, "id": "B04_scale_equality_only_coupler", "arm": "P6", "ns": 661379800, "status": "PASS", "degree": 6, "cells": 312, "candidates": 56}
+{"round": 0, "slot": 2, "id": "B04_scale_equality_only_coupler", "arm": "D8", "ns": 832574500, "status": "PASS", "degree": 8, "cells": 312, "candidates": 56}
+{"round": 0, "slot": 3, "id": "B04_scale_equality_only_coupler", "arm": "O6", "ns": 657303700, "status": "PASS", "degree": 6, "cells": 128, "candidates": 56}
+{"round": 0, "slot": 4, "id": "B04_scale_equality_only_coupler", "arm": "D12", "ns": 1275823000, "status": "PASS", "degree": 12, "cells": 312, "candidates": 56}
+{"round": 0, "slot": 5, "id": "B04_scale_equality_only_coupler", "arm": "whole", "ns": 308917400, "status": "UNKNOWN", "visited": 336}
+{"round": 0, "slot": 0, "id": "A01-fixed", "arm": "P6", "ns": 658669100, "status": "REJECT", "witness": [-1, 1, "vertex", ["9062529/20000", "3417/80", "2800197/10000", "277497/1000"], ["open", "-1/4", "-1/19"]], "degree": 6, "cells": 229, "candidates": 24}
+{"round": 0, "slot": 1, "id": "A01-fixed", "arm": "O6", "ns": 755207700, "status": "REJECT", "witness": [-1, 1, "vertex", ["9062529/20000", "3417/80", "2800197/10000", "277497/1000"], ["open", "-1/4", "-1/19"]], "degree": 6, "cells": 103, "candidates": 24}
+{"round": 0, "slot": 2, "id": "A01-fixed", "arm": "D6", "ns": 1031133600, "status": "REJECT", "witness": [-1, 1, "vertex", ["9062529/20000", "3417/80", "2800197/10000", "277497/1000"], ["open", "-1/4", "-1/19"]], "degree": 6, "cells": 318, "candidates": 35}
+{"round": 0, "slot": 3, "id": "A01-fixed", "arm": "whole", "ns": 10961500, "status": "REJECT", "visited": 0}
+{"round": 0, "slot": 4, "id": "A01-fixed", "arm": "D8", "ns": 1593693000, "status": "REJECT", "witness": [-1, 1, "vertex", ["9062529/20000", "3417/80", "2800197/10000", "277497/1000"], ["open", "-1/4", "-1/19"]], "degree": 8, "cells": 318, "candidates": 35}
+{"round": 0, "slot": 5, "id": "A01-fixed", "arm": "D12", "ns": 2301403500, "status": "REJECT", "witness": [-1, 1, "vertex", ["9062529/20000", "3417/80", "2800197/10000", "277497/1000"], ["open", "-1/4", "-1/19"]], "degree": 12, "cells": 318, "candidates": 35}
+{"round": 0, "slot": 0, "id": "A17-fixed", "arm": "O6", "ns": 1031835700, "status": "PASS", "degree": 6, "cells": 190, "candidates": 38}
+{"round": 0, "slot": 1, "id": "A17-fixed", "arm": "whole", "ns": 107497200, "status": "PASS", "visited": 82}
+{"round": 0, "slot": 2, "id": "A17-fixed", "arm": "P6", "ns": 1066926400, "status": "PASS", "degree": 6, "cells": 418, "candidates": 38}
+{"round": 0, "slot": 3, "id": "A17-fixed", "arm": "D12", "ns": 3948535400, "status": "PASS", "degree": 12, "cells": 628, "candidates": 56}
+{"round": 0, "slot": 4, "id": "A17-fixed", "arm": "D6", "ns": 1745571100, "status": "PASS", "degree": 6, "cells": 628, "candidates": 56}
+{"round": 0, "slot": 5, "id": "A17-fixed", "arm": "D8", "ns": 2678407400, "status": "PASS", "degree": 8, "cells": 628, "candidates": 56}
+{"round": 0, "slot": 0, "id": "Tatiekam-012", "arm": "whole", "ns": 162401700, "status": "PASS", "visited": 80}
+{"round": 0, "slot": 1, "id": "Tatiekam-012", "arm": "D12", "ns": 3673184700, "status": "PASS", "degree": 12, "cells": 676, "candidates": 56}
+{"round": 0, "slot": 2, "id": "Tatiekam-012", "arm": "O6", "ns": 1904598300, "status": "PASS", "degree": 6, "cells": 204, "candidates": 38}
+{"round": 0, "slot": 3, "id": "Tatiekam-012", "arm": "D8", "ns": 2368187400, "status": "PASS", "degree": 8, "cells": 676, "candidates": 56}
+{"round": 0, "slot": 4, "id": "Tatiekam-012", "arm": "P6", "ns": 1386410000, "status": "PASS", "degree": 6, "cells": 446, "candidates": 38}
+{"round": 0, "slot": 5, "id": "Tatiekam-012", "arm": "D6", "ns": 1518973200, "status": "PASS", "degree": 6, "cells": 676, "candidates": 56}
+{"round": 0, "slot": 0, "id": "Akhadkar-040", "arm": "D12", "ns": 3032003100, "status": "PASS", "degree": 12, "cells": 536, "candidates": 56}
+{"round": 0, "slot": 1, "id": "Akhadkar-040", "arm": "D8", "ns": 2178466100, "status": "PASS", "degree": 8, "cells": 536, "candidates": 56}
+{"round": 0, "slot": 2, "id": "Akhadkar-040", "arm": "whole", "ns": 585593500, "status": "PASS", "visited": 282}
+{"round": 0, "slot": 3, "id": "Akhadkar-040", "arm": "D6", "ns": 1401922700, "status": "PASS", "degree": 6, "cells": 536, "candidates": 56}
+{"round": 0, "slot": 4, "id": "Akhadkar-040", "arm": "O6", "ns": 858677200, "status": "PASS", "degree": 6, "cells": 166, "candidates": 38}
+{"round": 0, "slot": 5, "id": "Akhadkar-040", "arm": "P6", "ns": 857495200, "status": "PASS", "degree": 6, "cells": 370, "candidates": 38}
+{"round": 0, "slot": 0, "id": "V6-edge-only-violation", "arm": "D8", "ns": 1278467800, "status": "REJECT", "witness": [1, -1, "rocker", ["1", "1/1000000000000"], ["root", "-1", "-1"]], "degree": 8, "cells": 153, "candidates": 25}
+{"round": 0, "slot": 1, "id": "V6-edge-only-violation", "arm": "D6", "ns": 893227000, "status": "REJECT", "witness": [1, -1, "rocker", ["1", "1/1000000000000"], ["root", "-1", "-1"]], "degree": 6, "cells": 153, "candidates": 25}
+{"round": 0, "slot": 2, "id": "V6-edge-only-violation", "arm": "D12", "ns": 2072984000, "status": "REJECT", "witness": [1, -1, "rocker", ["1", "1/1000000000000"], ["root", "-1", "-1"]], "degree": 12, "cells": 153, "candidates": 25}
+{"round": 0, "slot": 3, "id": "V6-edge-only-violation", "arm": "P6", "ns": 613155800, "status": "REJECT", "witness": [1, -1, "rocker", ["1", "1/1000000000000"], ["root", "-1", "-1"]], "degree": 6, "cells": 112, "candidates": 18}
+{"round": 0, "slot": 4, "id": "V6-edge-only-violation", "arm": "whole", "ns": 3595624900, "status": "UNKNOWN", "visited": 1024}
+{"round": 0, "slot": 5, "id": "V6-edge-only-violation", "arm": "O6", "ns": 660816400, "status": "REJECT", "witness": [1, -1, "rocker", ["1", "1/1000000000000"], ["open", "-1", "1"]], "degree": 6, "cells": 48, "candidates": 18}
+{"round": 1, "slot": 0, "id": "S1-near", "arm": "D6", "ns": 1790851500, "status": "PASS", "degree": 6, "cells": 632, "candidates": 56}
+{"round": 1, "slot": 1, "id": "S1-near", "arm": "P6", "ns": 1216123100, "status": "PASS", "degree": 6, "cells": 422, "candidates": 38}
+{"round": 1, "slot": 2, "id": "S1-near", "arm": "D8", "ns": 2429380000, "status": "PASS", "degree": 8, "cells": 632, "candidates": 56}
+{"round": 1, "slot": 3, "id": "S1-near", "arm": "O6", "ns": 1028362900, "status": "PASS", "degree": 6, "cells": 192, "candidates": 38}
+{"round": 1, "slot": 4, "id": "S1-near", "arm": "D12", "ns": 3247500700, "status": "PASS", "degree": 12, "cells": 632, "candidates": 56}
+{"round": 1, "slot": 5, "id": "S1-near", "arm": "whole", "ns": 381041300, "status": "PASS", "visited": 278}
+{"round": 1, "slot": 0, "id": "B04_scale_equality_only_coupler", "arm": "P6", "ns": 680400400, "status": "PASS", "degree": 6, "cells": 312, "candidates": 56}
+{"round": 1, "slot": 1, "id": "B04_scale_equality_only_coupler", "arm": "O6", "ns": 638277100, "status": "PASS", "degree": 6, "cells": 128, "candidates": 56}
+{"round": 1, "slot": 2, "id": "B04_scale_equality_only_coupler", "arm": "D6", "ns": 651926700, "status": "PASS", "degree": 6, "cells": 312, "candidates": 56}
+{"round": 1, "slot": 3, "id": "B04_scale_equality_only_coupler", "arm": "whole", "ns": 308731800, "status": "UNKNOWN", "visited": 336}
+{"round": 1, "slot": 4, "id": "B04_scale_equality_only_coupler", "arm": "D8", "ns": 790423900, "status": "PASS", "degree": 8, "cells": 312, "candidates": 56}
+{"round": 1, "slot": 5, "id": "B04_scale_equality_only_coupler", "arm": "D12", "ns": 1185061100, "status": "PASS", "degree": 12, "cells": 312, "candidates": 56}
+{"round": 1, "slot": 0, "id": "A01-fixed", "arm": "O6", "ns": 654966900, "status": "REJECT", "witness": [-1, 1, "vertex", ["9062529/20000", "3417/80", "2800197/10000", "277497/1000"], ["open", "-1/4", "-1/19"]], "degree": 6, "cells": 103, "candidates": 24}
+{"round": 1, "slot": 1, "id": "A01-fixed", "arm": "whole", "ns": 9979200, "status": "REJECT", "visited": 0}
+{"round": 1, "slot": 2, "id": "A01-fixed", "arm": "P6", "ns": 617594400, "status": "REJECT", "witness": [-1, 1, "vertex", ["9062529/20000", "3417/80", "2800197/10000", "277497/1000"], ["open", "-1/4", "-1/19"]], "degree": 6, "cells": 229, "candidates": 24}
+{"round": 1, "slot": 3, "id": "A01-fixed", "arm": "D12", "ns": 2118584200, "status": "REJECT", "witness": [-1, 1, "vertex", ["9062529/20000", "3417/80", "2800197/10000", "277497/1000"], ["open", "-1/4", "-1/19"]], "degree": 12, "cells": 318, "candidates": 35}
+{"round": 1, "slot": 4, "id": "A01-fixed", "arm": "D6", "ns": 961653900, "status": "REJECT", "witness": [-1, 1, "vertex", ["9062529/20000", "3417/80", "2800197/10000", "277497/1000"], ["open", "-1/4", "-1/19"]], "degree": 6, "cells": 318, "candidates": 35}
+{"round": 1, "slot": 5, "id": "A01-fixed", "arm": "D8", "ns": 1540643200, "status": "REJECT", "witness": [-1, 1, "vertex", ["9062529/20000", "3417/80", "2800197/10000", "277497/1000"], ["open", "-1/4", "-1/19"]], "degree": 8, "cells": 318, "candidates": 35}
+{"round": 1, "slot": 0, "id": "A17-fixed", "arm": "whole", "ns": 104113700, "status": "PASS", "visited": 82}
+{"round": 1, "slot": 1, "id": "A17-fixed", "arm": "D12", "ns": 3421419700, "status": "PASS", "degree": 12, "cells": 628, "candidates": 56}
+{"round": 1, "slot": 2, "id": "A17-fixed", "arm": "O6", "ns": 951719700, "status": "PASS", "degree": 6, "cells": 190, "candidates": 38}
+{"round": 1, "slot": 3, "id": "A17-fixed", "arm": "D8", "ns": 2240010100, "status": "PASS", "degree": 8, "cells": 628, "candidates": 56}
+{"round": 1, "slot": 4, "id": "A17-fixed", "arm": "P6", "ns": 967750800, "status": "PASS", "degree": 6, "cells": 418, "candidates": 38}
+{"round": 1, "slot": 5, "id": "A17-fixed", "arm": "D6", "ns": 1521215500, "status": "PASS", "degree": 6, "cells": 628, "candidates": 56}
+{"round": 1, "slot": 0, "id": "Tatiekam-012", "arm": "D12", "ns": 2027145300, "status": "PASS", "degree": 12, "cells": 676, "candidates": 56}
+{"round": 1, "slot": 1, "id": "Tatiekam-012", "arm": "D8", "ns": 1448269500, "status": "PASS", "degree": 8, "cells": 676, "candidates": 56}
+{"round": 1, "slot": 2, "id": "Tatiekam-012", "arm": "whole", "ns": 97995400, "status": "PASS", "visited": 80}
+{"round": 1, "slot": 3, "id": "Tatiekam-012", "arm": "D6", "ns": 1122245800, "status": "PASS", "degree": 6, "cells": 676, "candidates": 56}
+{"round": 1, "slot": 4, "id": "Tatiekam-012", "arm": "O6", "ns": 727701500, "status": "PASS", "degree": 6, "cells": 204, "candidates": 38}
+{"round": 1, "slot": 5, "id": "Tatiekam-012", "arm": "P6", "ns": 720102300, "status": "PASS", "degree": 6, "cells": 446, "candidates": 38}
+{"round": 1, "slot": 0, "id": "Akhadkar-040", "arm": "D8", "ns": 1303362600, "status": "PASS", "degree": 8, "cells": 536, "candidates": 56}
+{"round": 1, "slot": 1, "id": "Akhadkar-040", "arm": "D6", "ns": 1073647100, "status": "PASS", "degree": 6, "cells": 536, "candidates": 56}
+{"round": 1, "slot": 2, "id": "Akhadkar-040", "arm": "D12", "ns": 1953588400, "status": "PASS", "degree": 12, "cells": 536, "candidates": 56}
+{"round": 1, "slot": 3, "id": "Akhadkar-040", "arm": "P6", "ns": 751655200, "status": "PASS", "degree": 6, "cells": 370, "candidates": 38}
+{"round": 1, "slot": 4, "id": "Akhadkar-040", "arm": "whole", "ns": 369063400, "status": "PASS", "visited": 282}
+{"round": 1, "slot": 5, "id": "Akhadkar-040", "arm": "O6", "ns": 708797200, "status": "PASS", "degree": 6, "cells": 166, "candidates": 38}
+{"round": 1, "slot": 0, "id": "V6-edge-only-violation", "arm": "D6", "ns": 760772300, "status": "REJECT", "witness": [1, -1, "rocker", ["1", "1/1000000000000"], ["root", "-1", "-1"]], "degree": 6, "cells": 153, "candidates": 25}
+{"round": 1, "slot": 1, "id": "V6-edge-only-violation", "arm": "P6", "ns": 572129900, "status": "REJECT", "witness": [1, -1, "rocker", ["1", "1/1000000000000"], ["root", "-1", "-1"]], "degree": 6, "cells": 112, "candidates": 18}
+{"round": 1, "slot": 2, "id": "V6-edge-only-violation", "arm": "D8", "ns": 1132185100, "status": "REJECT", "witness": [1, -1, "rocker", ["1", "1/1000000000000"], ["root", "-1", "-1"]], "degree": 8, "cells": 153, "candidates": 25}
+{"round": 1, "slot": 3, "id": "V6-edge-only-violation", "arm": "O6", "ns": 541091400, "status": "REJECT", "witness": [1, -1, "rocker", ["1", "1/1000000000000"], ["open", "-1", "1"]], "degree": 6, "cells": 48, "candidates": 18}
+{"round": 1, "slot": 4, "id": "V6-edge-only-violation", "arm": "D12", "ns": 1833678300, "status": "REJECT", "witness": [1, -1, "rocker", ["1", "1/1000000000000"], ["root", "-1", "-1"]], "degree": 12, "cells": 153, "candidates": 25}
+{"round": 1, "slot": 5, "id": "V6-edge-only-violation", "arm": "whole", "ns": 3073680500, "status": "UNKNOWN", "visited": 1024}
+{"round": 1, "slot": 0, "id": "A09_centered_compatibility", "arm": "D8", "ns": 1244936200, "status": "PASS", "degree": 8, "cells": 392, "candidates": 56}
+{"round": 1, "slot": 1, "id": "A09_centered_compatibility", "arm": "D6", "ns": 891263700, "status": "PASS", "degree": 6, "cells": 392, "candidates": 56}
+{"round": 1, "slot": 2, "id": "A09_centered_compatibility", "arm": "D12", "ns": 1809755400, "status": "PASS", "degree": 12, "cells": 392, "candidates": 56}
+{"round": 1, "slot": 3, "id": "A09_centered_compatibility", "arm": "P6", "ns": 604182300, "status": "PASS", "degree": 6, "cells": 266, "candidates": 38}
+{"round": 1, "slot": 4, "id": "A09_centered_compatibility", "arm": "whole", "ns": 45665800, "status": "PASS", "visited": 36}
+{"round": 1, "slot": 5, "id": "A09_centered_compatibility", "arm": "O6", "ns": 654135500, "status": "PASS", "degree": 6, "cells": 114, "candidates": 38}
+{"round": 2, "slot": 0, "id": "B04_scale_equality_only_coupler", "arm": "O6", "ns": 709685800, "status": "PASS", "degree": 6, "cells": 128, "candidates": 56}
+{"round": 2, "slot": 1, "id": "B04_scale_equality_only_coupler", "arm": "whole", "ns": 383240900, "status": "UNKNOWN", "visited": 336}
+{"round": 2, "slot": 2, "id": "B04_scale_equality_only_coupler", "arm": "P6", "ns": 826005800, "status": "PASS", "degree": 6, "cells": 312, "candidates": 56}
+{"round": 2, "slot": 3, "id": "B04_scale_equality_only_coupler", "arm": "D12", "ns": 1340747200, "status": "PASS", "degree": 12, "cells": 312, "candidates": 56}
+{"round": 2, "slot": 4, "id": "B04_scale_equality_only_coupler", "arm": "D6", "ns": 644251300, "status": "PASS", "degree": 6, "cells": 312, "candidates": 56}
+{"round": 2, "slot": 5, "id": "B04_scale_equality_only_coupler", "arm": "D8", "ns": 972200900, "status": "PASS", "degree": 8, "cells": 312, "candidates": 56}
+{"round": 2, "slot": 0, "id": "A01-fixed", "arm": "whole", "ns": 10268300, "status": "REJECT", "visited": 0}
+{"round": 2, "slot": 1, "id": "A01-fixed", "arm": "D12", "ns": 2384290400, "status": "REJECT", "witness": [-1, 1, "vertex", ["9062529/20000", "3417/80", "2800197/10000", "277497/1000"], ["open", "-1/4", "-1/19"]], "degree": 12, "cells": 318, "candidates": 35}
+{"round": 2, "slot": 2, "id": "A01-fixed", "arm": "O6", "ns": 642844600, "status": "REJECT", "witness": [-1, 1, "vertex", ["9062529/20000", "3417/80", "2800197/10000", "277497/1000"], ["open", "-1/4", "-1/19"]], "degree": 6, "cells": 103, "candidates": 24}
+{"round": 2, "slot": 3, "id": "A01-fixed", "arm": "D8", "ns": 1463115700, "status": "REJECT", "witness": [-1, 1, "vertex", ["9062529/20000", "3417/80", "2800197/10000", "277497/1000"], ["open", "-1/4", "-1/19"]], "degree": 8, "cells": 318, "candidates": 35}
+{"round": 2, "slot": 4, "id": "A01-fixed", "arm": "P6", "ns": 672592600, "status": "REJECT", "witness": [-1, 1, "vertex", ["9062529/20000", "3417/80", "2800197/10000", "277497/1000"], ["open", "-1/4", "-1/19"]], "degree": 6, "cells": 229, "candidates": 24}
+{"round": 2, "slot": 5, "id": "A01-fixed", "arm": "D6", "ns": 1029846700, "status": "REJECT", "witness": [-1, 1, "vertex", ["9062529/20000", "3417/80", "2800197/10000", "277497/1000"], ["open", "-1/4", "-1/19"]], "degree": 6, "cells": 318, "candidates": 35}
+{"round": 2, "slot": 0, "id": "A17-fixed", "arm": "D12", "ns": 3866804100, "status": "PASS", "degree": 12, "cells": 628, "candidates": 56}
+{"round": 2, "slot": 1, "id": "A17-fixed", "arm": "D8", "ns": 2486376200, "status": "PASS", "degree": 8, "cells": 628, "candidates": 56}
+{"round": 2, "slot": 2, "id": "A17-fixed", "arm": "whole", "ns": 117136300, "status": "PASS", "visited": 82}
+{"round": 2, "slot": 3, "id": "A17-fixed", "arm": "D6", "ns": 1528829200, "status": "PASS", "degree": 6, "cells": 628, "candidates": 56}
+{"round": 2, "slot": 4, "id": "A17-fixed", "arm": "O6", "ns": 1055795500, "status": "PASS", "degree": 6, "cells": 190, "candidates": 38}
+{"round": 2, "slot": 5, "id": "A17-fixed", "arm": "P6", "ns": 1070913600, "status": "PASS", "degree": 6, "cells": 418, "candidates": 38}
+{"round": 2, "slot": 0, "id": "Tatiekam-012", "arm": "D8", "ns": 1501784300, "status": "PASS", "degree": 8, "cells": 676, "candidates": 56}
+{"round": 2, "slot": 1, "id": "Tatiekam-012", "arm": "D6", "ns": 1200404200, "status": "PASS", "degree": 6, "cells": 676, "candidates": 56}
+{"round": 2, "slot": 2, "id": "Tatiekam-012", "arm": "D12", "ns": 2133035000, "status": "PASS", "degree": 12, "cells": 676, "candidates": 56}
+{"round": 2, "slot": 3, "id": "Tatiekam-012", "arm": "P6", "ns": 715659700, "status": "PASS", "degree": 6, "cells": 446, "candidates": 38}
+{"round": 2, "slot": 4, "id": "Tatiekam-012", "arm": "whole", "ns": 96887000, "status": "PASS", "visited": 80}
+{"round": 2, "slot": 5, "id": "Tatiekam-012", "arm": "O6", "ns": 704426500, "status": "PASS", "degree": 6, "cells": 204, "candidates": 38}
+{"round": 2, "slot": 0, "id": "Akhadkar-040", "arm": "D6", "ns": 1012421700, "status": "PASS", "degree": 6, "cells": 536, "candidates": 56}
+{"round": 2, "slot": 1, "id": "Akhadkar-040", "arm": "P6", "ns": 667496200, "status": "PASS", "degree": 6, "cells": 370, "candidates": 38}
+{"round": 2, "slot": 2, "id": "Akhadkar-040", "arm": "D8", "ns": 1349433100, "status": "PASS", "degree": 8, "cells": 536, "candidates": 56}
+{"round": 2, "slot": 3, "id": "Akhadkar-040", "arm": "O6", "ns": 691587000, "status": "PASS", "degree": 6, "cells": 166, "candidates": 38}
+{"round": 2, "slot": 4, "id": "Akhadkar-040", "arm": "D12", "ns": 1938263700, "status": "PASS", "degree": 12, "cells": 536, "candidates": 56}
+{"round": 2, "slot": 5, "id": "Akhadkar-040", "arm": "whole", "ns": 355802900, "status": "PASS", "visited": 282}
+{"round": 2, "slot": 0, "id": "V6-edge-only-violation", "arm": "P6", "ns": 541132600, "status": "REJECT", "witness": [1, -1, "rocker", ["1", "1/1000000000000"], ["root", "-1", "-1"]], "degree": 6, "cells": 112, "candidates": 18}
+{"round": 2, "slot": 1, "id": "V6-edge-only-violation", "arm": "O6", "ns": 535066600, "status": "REJECT", "witness": [1, -1, "rocker", ["1", "1/1000000000000"], ["open", "-1", "1"]], "degree": 6, "cells": 48, "candidates": 18}
+{"round": 2, "slot": 2, "id": "V6-edge-only-violation", "arm": "D6", "ns": 757602600, "status": "REJECT", "witness": [1, -1, "rocker", ["1", "1/1000000000000"], ["root", "-1", "-1"]], "degree": 6, "cells": 153, "candidates": 25}
+{"round": 2, "slot": 3, "id": "V6-edge-only-violation", "arm": "whole", "ns": 3068950000, "status": "UNKNOWN", "visited": 1024}
+{"round": 2, "slot": 4, "id": "V6-edge-only-violation", "arm": "D8", "ns": 1168584200, "status": "REJECT", "witness": [1, -1, "rocker", ["1", "1/1000000000000"], ["root", "-1", "-1"]], "degree": 8, "cells": 153, "candidates": 25}
+{"round": 2, "slot": 5, "id": "V6-edge-only-violation", "arm": "D12", "ns": 1757603300, "status": "REJECT", "witness": [1, -1, "rocker", ["1", "1/1000000000000"], ["root", "-1", "-1"]], "degree": 12, "cells": 153, "candidates": 25}
+{"round": 2, "slot": 0, "id": "A09_centered_compatibility", "arm": "D6", "ns": 883865800, "status": "PASS", "degree": 6, "cells": 392, "candidates": 56}
+{"round": 2, "slot": 1, "id": "A09_centered_compatibility", "arm": "P6", "ns": 571741300, "status": "PASS", "degree": 6, "cells": 266, "candidates": 38}
+{"round": 2, "slot": 2, "id": "A09_centered_compatibility", "arm": "D8", "ns": 1184912000, "status": "PASS", "degree": 8, "cells": 392, "candidates": 56}
+{"round": 2, "slot": 3, "id": "A09_centered_compatibility", "arm": "O6", "ns": 593056800, "status": "PASS", "degree": 6, "cells": 114, "candidates": 38}
+{"round": 2, "slot": 4, "id": "A09_centered_compatibility", "arm": "D12", "ns": 1792535200, "status": "PASS", "degree": 12, "cells": 392, "candidates": 56}
+{"round": 2, "slot": 5, "id": "A09_centered_compatibility", "arm": "whole", "ns": 52092600, "status": "PASS", "visited": 36}
+{"round": 2, "slot": 0, "id": "S1-near", "arm": "P6", "ns": 1041817800, "status": "PASS", "degree": 6, "cells": 422, "candidates": 38}
+{"round": 2, "slot": 1, "id": "S1-near", "arm": "O6", "ns": 1054381900, "status": "PASS", "degree": 6, "cells": 192, "candidates": 38}
+{"round": 2, "slot": 2, "id": "S1-near", "arm": "D6", "ns": 1539997900, "status": "PASS", "degree": 6, "cells": 632, "candidates": 56}
+{"round": 2, "slot": 3, "id": "S1-near", "arm": "whole", "ns": 369952100, "status": "PASS", "visited": 278}
+{"round": 2, "slot": 4, "id": "S1-near", "arm": "D8", "ns": 2162796800, "status": "PASS", "degree": 8, "cells": 632, "candidates": 56}
+{"round": 2, "slot": 5, "id": "S1-near", "arm": "D12", "ns": 3331719000, "status": "PASS", "degree": 12, "cells": 632, "candidates": 56}
+{"round": 3, "slot": 0, "id": "A01-fixed", "arm": "D12", "ns": 2306914700, "status": "REJECT", "witness": [-1, 1, "vertex", ["9062529/20000", "3417/80", "2800197/10000", "277497/1000"], ["open", "-1/4", "-1/19"]], "degree": 12, "cells": 318, "candidates": 35}
+{"round": 3, "slot": 1, "id": "A01-fixed", "arm": "D8", "ns": 1417317000, "status": "REJECT", "witness": [-1, 1, "vertex", ["9062529/20000", "3417/80", "2800197/10000", "277497/1000"], ["open", "-1/4", "-1/19"]], "degree": 8, "cells": 318, "candidates": 35}
+{"round": 3, "slot": 2, "id": "A01-fixed", "arm": "whole", "ns": 9692900, "status": "REJECT", "visited": 0}
+{"round": 3, "slot": 3, "id": "A01-fixed", "arm": "D6", "ns": 957606200, "status": "REJECT", "witness": [-1, 1, "vertex", ["9062529/20000", "3417/80", "2800197/10000", "277497/1000"], ["open", "-1/4", "-1/19"]], "degree": 6, "cells": 318, "candidates": 35}
+{"round": 3, "slot": 4, "id": "A01-fixed", "arm": "O6", "ns": 642433900, "status": "REJECT", "witness": [-1, 1, "vertex", ["9062529/20000", "3417/80", "2800197/10000", "277497/1000"], ["open", "-1/4", "-1/19"]], "degree": 6, "cells": 103, "candidates": 24}
+{"round": 3, "slot": 5, "id": "A01-fixed", "arm": "P6", "ns": 672816800, "status": "REJECT", "witness": [-1, 1, "vertex", ["9062529/20000", "3417/80", "2800197/10000", "277497/1000"], ["open", "-1/4", "-1/19"]], "degree": 6, "cells": 229, "candidates": 24}
+{"round": 3, "slot": 0, "id": "A17-fixed", "arm": "D8", "ns": 2301918600, "status": "PASS", "degree": 8, "cells": 628, "candidates": 56}
+{"round": 3, "slot": 1, "id": "A17-fixed", "arm": "D6", "ns": 1610077900, "status": "PASS", "degree": 6, "cells": 628, "candidates": 56}
+{"round": 3, "slot": 2, "id": "A17-fixed", "arm": "D12", "ns": 3766260400, "status": "PASS", "degree": 12, "cells": 628, "candidates": 56}
+{"round": 3, "slot": 3, "id": "A17-fixed", "arm": "P6", "ns": 1104438500, "status": "PASS", "degree": 6, "cells": 418, "candidates": 38}
+{"round": 3, "slot": 4, "id": "A17-fixed", "arm": "whole", "ns": 110982800, "status": "PASS", "visited": 82}
+{"round": 3, "slot": 5, "id": "A17-fixed", "arm": "O6", "ns": 991158900, "status": "PASS", "degree": 6, "cells": 190, "candidates": 38}
+{"round": 3, "slot": 0, "id": "Tatiekam-012", "arm": "D6", "ns": 1223211900, "status": "PASS", "degree": 6, "cells": 676, "candidates": 56}
+{"round": 3, "slot": 1, "id": "Tatiekam-012", "arm": "P6", "ns": 802973900, "status": "PASS", "degree": 6, "cells": 446, "candidates": 38}
+{"round": 3, "slot": 2, "id": "Tatiekam-012", "arm": "D8", "ns": 1400812600, "status": "PASS", "degree": 8, "cells": 676, "candidates": 56}
+{"round": 3, "slot": 3, "id": "Tatiekam-012", "arm": "O6", "ns": 756010500, "status": "PASS", "degree": 6, "cells": 204, "candidates": 38}
+{"round": 3, "slot": 4, "id": "Tatiekam-012", "arm": "D12", "ns": 2133043700, "status": "PASS", "degree": 12, "cells": 676, "candidates": 56}
+{"round": 3, "slot": 5, "id": "Tatiekam-012", "arm": "whole", "ns": 96447600, "status": "PASS", "visited": 80}
+{"round": 3, "slot": 0, "id": "Akhadkar-040", "arm": "P6", "ns": 699018500, "status": "PASS", "degree": 6, "cells": 370, "candidates": 38}
+{"round": 3, "slot": 1, "id": "Akhadkar-040", "arm": "O6", "ns": 724638100, "status": "PASS", "degree": 6, "cells": 166, "candidates": 38}
+{"round": 3, "slot": 2, "id": "Akhadkar-040", "arm": "D6", "ns": 1105515400, "status": "PASS", "degree": 6, "cells": 536, "candidates": 56}
+{"round": 3, "slot": 3, "id": "Akhadkar-040", "arm": "whole", "ns": 351368600, "status": "PASS", "visited": 282}
+{"round": 3, "slot": 4, "id": "Akhadkar-040", "arm": "D8", "ns": 1381288500, "status": "PASS", "degree": 8, "cells": 536, "candidates": 56}
+{"round": 3, "slot": 5, "id": "Akhadkar-040", "arm": "D12", "ns": 1876885800, "status": "PASS", "degree": 12, "cells": 536, "candidates": 56}
+{"round": 3, "slot": 0, "id": "V6-edge-only-violation", "arm": "O6", "ns": 520348900, "status": "REJECT", "witness": [1, -1, "rocker", ["1", "1/1000000000000"], ["open", "-1", "1"]], "degree": 6, "cells": 48, "candidates": 18}
+{"round": 3, "slot": 1, "id": "V6-edge-only-violation", "arm": "whole", "ns": 3009883900, "status": "UNKNOWN", "visited": 1024}
+{"round": 3, "slot": 2, "id": "V6-edge-only-violation", "arm": "P6", "ns": 534192000, "status": "REJECT", "witness": [1, -1, "rocker", ["1", "1/1000000000000"], ["root", "-1", "-1"]], "degree": 6, "cells": 112, "candidates": 18}
+{"round": 3, "slot": 3, "id": "V6-edge-only-violation", "arm": "D12", "ns": 1767039300, "status": "REJECT", "witness": [1, -1, "rocker", ["1", "1/1000000000000"], ["root", "-1", "-1"]], "degree": 12, "cells": 153, "candidates": 25}
+{"round": 3, "slot": 4, "id": "V6-edge-only-violation", "arm": "D6", "ns": 733327800, "status": "REJECT", "witness": [1, -1, "rocker", ["1", "1/1000000000000"], ["root", "-1", "-1"]], "degree": 6, "cells": 153, "candidates": 25}
+{"round": 3, "slot": 5, "id": "V6-edge-only-violation", "arm": "D8", "ns": 1096682500, "status": "REJECT", "witness": [1, -1, "rocker", ["1", "1/1000000000000"], ["root", "-1", "-1"]], "degree": 8, "cells": 153, "candidates": 25}
+{"round": 3, "slot": 0, "id": "A09_centered_compatibility", "arm": "P6", "ns": 585867300, "status": "PASS", "degree": 6, "cells": 266, "candidates": 38}
+{"round": 3, "slot": 1, "id": "A09_centered_compatibility", "arm": "O6", "ns": 577399500, "status": "PASS", "degree": 6, "cells": 114, "candidates": 38}
+{"round": 3, "slot": 2, "id": "A09_centered_compatibility", "arm": "D6", "ns": 881364800, "status": "PASS", "degree": 6, "cells": 392, "candidates": 56}
+{"round": 3, "slot": 3, "id": "A09_centered_compatibility", "arm": "whole", "ns": 45830100, "status": "PASS", "visited": 36}
+{"round": 3, "slot": 4, "id": "A09_centered_compatibility", "arm": "D8", "ns": 1176977200, "status": "PASS", "degree": 8, "cells": 392, "candidates": 56}
+{"round": 3, "slot": 5, "id": "A09_centered_compatibility", "arm": "D12", "ns": 1686321100, "status": "PASS", "degree": 12, "cells": 392, "candidates": 56}
+{"round": 3, "slot": 0, "id": "S1-near", "arm": "O6", "ns": 962663200, "status": "PASS", "degree": 6, "cells": 192, "candidates": 38}
+{"round": 3, "slot": 1, "id": "S1-near", "arm": "whole", "ns": 371391800, "status": "PASS", "visited": 278}
+{"round": 3, "slot": 2, "id": "S1-near", "arm": "P6", "ns": 1006961700, "status": "PASS", "degree": 6, "cells": 422, "candidates": 38}
+{"round": 3, "slot": 3, "id": "S1-near", "arm": "D12", "ns": 3353326300, "status": "PASS", "degree": 12, "cells": 632, "candidates": 56}
+{"round": 3, "slot": 4, "id": "S1-near", "arm": "D6", "ns": 1579549700, "status": "PASS", "degree": 6, "cells": 632, "candidates": 56}
+{"round": 3, "slot": 5, "id": "S1-near", "arm": "D8", "ns": 2159838200, "status": "PASS", "degree": 8, "cells": 632, "candidates": 56}
+{"round": 3, "slot": 0, "id": "B04_scale_equality_only_coupler", "arm": "whole", "ns": 313071000, "status": "UNKNOWN", "visited": 336}
+{"round": 3, "slot": 1, "id": "B04_scale_equality_only_coupler", "arm": "D12", "ns": 1213633100, "status": "PASS", "degree": 12, "cells": 312, "candidates": 56}
+{"round": 3, "slot": 2, "id": "B04_scale_equality_only_coupler", "arm": "O6", "ns": 632361600, "status": "PASS", "degree": 6, "cells": 128, "candidates": 56}
+{"round": 3, "slot": 3, "id": "B04_scale_equality_only_coupler", "arm": "D8", "ns": 812244600, "status": "PASS", "degree": 8, "cells": 312, "candidates": 56}
+{"round": 3, "slot": 4, "id": "B04_scale_equality_only_coupler", "arm": "P6", "ns": 630287600, "status": "PASS", "degree": 6, "cells": 312, "candidates": 56}
+{"round": 3, "slot": 5, "id": "B04_scale_equality_only_coupler", "arm": "D6", "ns": 637554600, "status": "PASS", "degree": 6, "cells": 312, "candidates": 56}
+{"round": 4, "slot": 0, "id": "A17-fixed", "arm": "D6", "ns": 1482000500, "status": "PASS", "degree": 6, "cells": 628, "candidates": 56}
+{"round": 4, "slot": 1, "id": "A17-fixed", "arm": "P6", "ns": 955500700, "status": "PASS", "degree": 6, "cells": 418, "candidates": 38}
+{"round": 4, "slot": 2, "id": "A17-fixed", "arm": "D8", "ns": 2095166900, "status": "PASS", "degree": 8, "cells": 628, "candidates": 56}
+{"round": 4, "slot": 3, "id": "A17-fixed", "arm": "O6", "ns": 922457200, "status": "PASS", "degree": 6, "cells": 190, "candidates": 38}
+{"round": 4, "slot": 4, "id": "A17-fixed", "arm": "D12", "ns": 3303416800, "status": "PASS", "degree": 12, "cells": 628, "candidates": 56}
+{"round": 4, "slot": 5, "id": "A17-fixed", "arm": "whole", "ns": 102823800, "status": "PASS", "visited": 82}
+{"round": 4, "slot": 0, "id": "Tatiekam-012", "arm": "P6", "ns": 696290700, "status": "PASS", "degree": 6, "cells": 446, "candidates": 38}
+{"round": 4, "slot": 1, "id": "Tatiekam-012", "arm": "O6", "ns": 693765900, "status": "PASS", "degree": 6, "cells": 204, "candidates": 38}
+{"round": 4, "slot": 2, "id": "Tatiekam-012", "arm": "D6", "ns": 1067709900, "status": "PASS", "degree": 6, "cells": 676, "candidates": 56}
+{"round": 4, "slot": 3, "id": "Tatiekam-012", "arm": "whole", "ns": 90012900, "status": "PASS", "visited": 80}
+{"round": 4, "slot": 4, "id": "Tatiekam-012", "arm": "D8", "ns": 1308692300, "status": "PASS", "degree": 8, "cells": 676, "candidates": 56}
+{"round": 4, "slot": 5, "id": "Tatiekam-012", "arm": "D12", "ns": 2021889600, "status": "PASS", "degree": 12, "cells": 676, "candidates": 56}
+{"round": 4, "slot": 0, "id": "Akhadkar-040", "arm": "O6", "ns": 661244100, "status": "PASS", "degree": 6, "cells": 166, "candidates": 38}
+{"round": 4, "slot": 1, "id": "Akhadkar-040", "arm": "whole", "ns": 345528200, "status": "PASS", "visited": 282}
+{"round": 4, "slot": 2, "id": "Akhadkar-040", "arm": "P6", "ns": 665803400, "status": "PASS", "degree": 6, "cells": 370, "candidates": 38}
+{"round": 4, "slot": 3, "id": "Akhadkar-040", "arm": "D12", "ns": 1843868500, "status": "PASS", "degree": 12, "cells": 536, "candidates": 56}
+{"round": 4, "slot": 4, "id": "Akhadkar-040", "arm": "D6", "ns": 984058900, "status": "PASS", "degree": 6, "cells": 536, "candidates": 56}
+{"round": 4, "slot": 5, "id": "Akhadkar-040", "arm": "D8", "ns": 1276424800, "status": "PASS", "degree": 8, "cells": 536, "candidates": 56}
+{"round": 4, "slot": 0, "id": "V6-edge-only-violation", "arm": "whole", "ns": 2954207700, "status": "UNKNOWN", "visited": 1024}
+{"round": 4, "slot": 1, "id": "V6-edge-only-violation", "arm": "D12", "ns": 1672138300, "status": "REJECT", "witness": [1, -1, "rocker", ["1", "1/1000000000000"], ["root", "-1", "-1"]], "degree": 12, "cells": 153, "candidates": 25}
+{"round": 4, "slot": 2, "id": "V6-edge-only-violation", "arm": "O6", "ns": 506280700, "status": "REJECT", "witness": [1, -1, "rocker", ["1", "1/1000000000000"], ["open", "-1", "1"]], "degree": 6, "cells": 48, "candidates": 18}
+{"round": 4, "slot": 3, "id": "V6-edge-only-violation", "arm": "D8", "ns": 1087235900, "status": "REJECT", "witness": [1, -1, "rocker", ["1", "1/1000000000000"], ["root", "-1", "-1"]], "degree": 8, "cells": 153, "candidates": 25}
+{"round": 4, "slot": 4, "id": "V6-edge-only-violation", "arm": "P6", "ns": 499321800, "status": "REJECT", "witness": [1, -1, "rocker", ["1", "1/1000000000000"], ["root", "-1", "-1"]], "degree": 6, "cells": 112, "candidates": 18}
+{"round": 4, "slot": 5, "id": "V6-edge-only-violation", "arm": "D6", "ns": 706904200, "status": "REJECT", "witness": [1, -1, "rocker", ["1", "1/1000000000000"], ["root", "-1", "-1"]], "degree": 6, "cells": 153, "candidates": 25}
+{"round": 4, "slot": 0, "id": "A09_centered_compatibility", "arm": "O6", "ns": 559499900, "status": "PASS", "degree": 6, "cells": 114, "candidates": 38}
+{"round": 4, "slot": 1, "id": "A09_centered_compatibility", "arm": "whole", "ns": 43957900, "status": "PASS", "visited": 36}
+{"round": 4, "slot": 2, "id": "A09_centered_compatibility", "arm": "P6", "ns": 569364100, "status": "PASS", "degree": 6, "cells": 266, "candidates": 38}
+{"round": 4, "slot": 3, "id": "A09_centered_compatibility", "arm": "D12", "ns": 1675613800, "status": "PASS", "degree": 12, "cells": 392, "candidates": 56}
+{"round": 4, "slot": 4, "id": "A09_centered_compatibility", "arm": "D6", "ns": 851027200, "status": "PASS", "degree": 6, "cells": 392, "candidates": 56}
+{"round": 4, "slot": 5, "id": "A09_centered_compatibility", "arm": "D8", "ns": 1150570100, "status": "PASS", "degree": 8, "cells": 392, "candidates": 56}
+{"round": 4, "slot": 0, "id": "S1-near", "arm": "whole", "ns": 357427300, "status": "PASS", "visited": 278}
+{"round": 4, "slot": 1, "id": "S1-near", "arm": "D12", "ns": 3172138200, "status": "PASS", "degree": 12, "cells": 632, "candidates": 56}
+{"round": 4, "slot": 2, "id": "S1-near", "arm": "O6", "ns": 921362900, "status": "PASS", "degree": 6, "cells": 192, "candidates": 38}
+{"round": 4, "slot": 3, "id": "S1-near", "arm": "D8", "ns": 2063087600, "status": "PASS", "degree": 8, "cells": 632, "candidates": 56}
+{"round": 4, "slot": 4, "id": "S1-near", "arm": "P6", "ns": 900837700, "status": "PASS", "degree": 6, "cells": 422, "candidates": 38}
+{"round": 4, "slot": 5, "id": "S1-near", "arm": "D6", "ns": 1443915600, "status": "PASS", "degree": 6, "cells": 632, "candidates": 56}
+{"round": 4, "slot": 0, "id": "B04_scale_equality_only_coupler", "arm": "D12", "ns": 1154926300, "status": "PASS", "degree": 12, "cells": 312, "candidates": 56}
+{"round": 4, "slot": 1, "id": "B04_scale_equality_only_coupler", "arm": "D8", "ns": 770756400, "status": "PASS", "degree": 8, "cells": 312, "candidates": 56}
+{"round": 4, "slot": 2, "id": "B04_scale_equality_only_coupler", "arm": "whole", "ns": 291024500, "status": "UNKNOWN", "visited": 336}
+{"round": 4, "slot": 3, "id": "B04_scale_equality_only_coupler", "arm": "D6", "ns": 597969100, "status": "PASS", "degree": 6, "cells": 312, "candidates": 56}
+{"round": 4, "slot": 4, "id": "B04_scale_equality_only_coupler", "arm": "O6", "ns": 607698000, "status": "PASS", "degree": 6, "cells": 128, "candidates": 56}
+{"round": 4, "slot": 5, "id": "B04_scale_equality_only_coupler", "arm": "P6", "ns": 607738400, "status": "PASS", "degree": 6, "cells": 312, "candidates": 56}
+{"round": 4, "slot": 0, "id": "A01-fixed", "arm": "D8", "ns": 1346199600, "status": "REJECT", "witness": [-1, 1, "vertex", ["9062529/20000", "3417/80", "2800197/10000", "277497/1000"], ["open", "-1/4", "-1/19"]], "degree": 8, "cells": 318, "candidates": 35}
+{"round": 4, "slot": 1, "id": "A01-fixed", "arm": "D6", "ns": 888209800, "status": "REJECT", "witness": [-1, 1, "vertex", ["9062529/20000", "3417/80", "2800197/10000", "277497/1000"], ["open", "-1/4", "-1/19"]], "degree": 6, "cells": 318, "candidates": 35}
+{"round": 4, "slot": 2, "id": "A01-fixed", "arm": "D12", "ns": 1989166000, "status": "REJECT", "witness": [-1, 1, "vertex", ["9062529/20000", "3417/80", "2800197/10000", "277497/1000"], ["open", "-1/4", "-1/19"]], "degree": 12, "cells": 318, "candidates": 35}
+{"round": 4, "slot": 3, "id": "A01-fixed", "arm": "P6", "ns": 594154400, "status": "REJECT", "witness": [-1, 1, "vertex", ["9062529/20000", "3417/80", "2800197/10000", "277497/1000"], ["open", "-1/4", "-1/19"]], "degree": 6, "cells": 229, "candidates": 24}
+{"round": 4, "slot": 4, "id": "A01-fixed", "arm": "whole", "ns": 9635700, "status": "REJECT", "visited": 0}
+{"round": 4, "slot": 5, "id": "A01-fixed", "arm": "O6", "ns": 607806500, "status": "REJECT", "witness": [-1, 1, "vertex", ["9062529/20000", "3417/80", "2800197/10000", "277497/1000"], ["open", "-1/4", "-1/19"]], "degree": 6, "cells": 103, "candidates": 24}
+{"round": 5, "slot": 0, "id": "Tatiekam-012", "arm": "O6", "ns": 686850600, "status": "PASS", "degree": 6, "cells": 204, "candidates": 38}
+{"round": 5, "slot": 1, "id": "Tatiekam-012", "arm": "whole", "ns": 92200700, "status": "PASS", "visited": 80}
+{"round": 5, "slot": 2, "id": "Tatiekam-012", "arm": "P6", "ns": 691796500, "status": "PASS", "degree": 6, "cells": 446, "candidates": 38}
+{"round": 5, "slot": 3, "id": "Tatiekam-012", "arm": "D12", "ns": 1987677100, "status": "PASS", "degree": 12, "cells": 676, "candidates": 56}
+{"round": 5, "slot": 4, "id": "Tatiekam-012", "arm": "D6", "ns": 1057624600, "status": "PASS", "degree": 6, "cells": 676, "candidates": 56}
+{"round": 5, "slot": 5, "id": "Tatiekam-012", "arm": "D8", "ns": 1337679800, "status": "PASS", "degree": 8, "cells": 676, "candidates": 56}
+{"round": 5, "slot": 0, "id": "Akhadkar-040", "arm": "whole", "ns": 344658300, "status": "PASS", "visited": 282}
+{"round": 5, "slot": 1, "id": "Akhadkar-040", "arm": "D12", "ns": 1829624000, "status": "PASS", "degree": 12, "cells": 536, "candidates": 56}
+{"round": 5, "slot": 2, "id": "Akhadkar-040", "arm": "O6", "ns": 656926000, "status": "PASS", "degree": 6, "cells": 166, "candidates": 38}
+{"round": 5, "slot": 3, "id": "Akhadkar-040", "arm": "D8", "ns": 1274718700, "status": "PASS", "degree": 8, "cells": 536, "candidates": 56}
+{"round": 5, "slot": 4, "id": "Akhadkar-040", "arm": "P6", "ns": 649569200, "status": "PASS", "degree": 6, "cells": 370, "candidates": 38}
+{"round": 5, "slot": 5, "id": "Akhadkar-040", "arm": "D6", "ns": 992550200, "status": "PASS", "degree": 6, "cells": 536, "candidates": 56}
+{"round": 5, "slot": 0, "id": "V6-edge-only-violation", "arm": "D12", "ns": 1653558600, "status": "REJECT", "witness": [1, -1, "rocker", ["1", "1/1000000000000"], ["root", "-1", "-1"]], "degree": 12, "cells": 153, "candidates": 25}
+{"round": 5, "slot": 1, "id": "V6-edge-only-violation", "arm": "D8", "ns": 1068248600, "status": "REJECT", "witness": [1, -1, "rocker", ["1", "1/1000000000000"], ["root", "-1", "-1"]], "degree": 8, "cells": 153, "candidates": 25}
+{"round": 5, "slot": 2, "id": "V6-edge-only-violation", "arm": "whole", "ns": 2893350000, "status": "UNKNOWN", "visited": 1024}
+{"round": 5, "slot": 3, "id": "V6-edge-only-violation", "arm": "D6", "ns": 718610500, "status": "REJECT", "witness": [1, -1, "rocker", ["1", "1/1000000000000"], ["root", "-1", "-1"]], "degree": 6, "cells": 153, "candidates": 25}
+{"round": 5, "slot": 4, "id": "V6-edge-only-violation", "arm": "O6", "ns": 514858100, "status": "REJECT", "witness": [1, -1, "rocker", ["1", "1/1000000000000"], ["open", "-1", "1"]], "degree": 6, "cells": 48, "candidates": 18}
+{"round": 5, "slot": 5, "id": "V6-edge-only-violation", "arm": "P6", "ns": 500983400, "status": "REJECT", "witness": [1, -1, "rocker", ["1", "1/1000000000000"], ["root", "-1", "-1"]], "degree": 6, "cells": 112, "candidates": 18}
+{"round": 5, "slot": 0, "id": "A09_centered_compatibility", "arm": "whole", "ns": 43509300, "status": "PASS", "visited": 36}
+{"round": 5, "slot": 1, "id": "A09_centered_compatibility", "arm": "D12", "ns": 1666753200, "status": "PASS", "degree": 12, "cells": 392, "candidates": 56}
+{"round": 5, "slot": 2, "id": "A09_centered_compatibility", "arm": "O6", "ns": 584725100, "status": "PASS", "degree": 6, "cells": 114, "candidates": 38}
+{"round": 5, "slot": 3, "id": "A09_centered_compatibility", "arm": "D8", "ns": 1127401700, "status": "PASS", "degree": 8, "cells": 392, "candidates": 56}
+{"round": 5, "slot": 4, "id": "A09_centered_compatibility", "arm": "P6", "ns": 574291000, "status": "PASS", "degree": 6, "cells": 266, "candidates": 38}
+{"round": 5, "slot": 5, "id": "A09_centered_compatibility", "arm": "D6", "ns": 848545800, "status": "PASS", "degree": 6, "cells": 392, "candidates": 56}
+{"round": 5, "slot": 0, "id": "S1-near", "arm": "D12", "ns": 3139975300, "status": "PASS", "degree": 12, "cells": 632, "candidates": 56}
+{"round": 5, "slot": 1, "id": "S1-near", "arm": "D8", "ns": 2053676600, "status": "PASS", "degree": 8, "cells": 632, "candidates": 56}
+{"round": 5, "slot": 2, "id": "S1-near", "arm": "whole", "ns": 355940000, "status": "PASS", "visited": 278}
+{"round": 5, "slot": 3, "id": "S1-near", "arm": "D6", "ns": 1499808600, "status": "PASS", "degree": 6, "cells": 632, "candidates": 56}
+{"round": 5, "slot": 4, "id": "S1-near", "arm": "O6", "ns": 904008300, "status": "PASS", "degree": 6, "cells": 192, "candidates": 38}
+{"round": 5, "slot": 5, "id": "S1-near", "arm": "P6", "ns": 920362900, "status": "PASS", "degree": 6, "cells": 422, "candidates": 38}
+{"round": 5, "slot": 0, "id": "B04_scale_equality_only_coupler", "arm": "D8", "ns": 784516600, "status": "PASS", "degree": 8, "cells": 312, "candidates": 56}
+{"round": 5, "slot": 1, "id": "B04_scale_equality_only_coupler", "arm": "D6", "ns": 606083000, "status": "PASS", "degree": 6, "cells": 312, "candidates": 56}
+{"round": 5, "slot": 2, "id": "B04_scale_equality_only_coupler", "arm": "D12", "ns": 1138563600, "status": "PASS", "degree": 12, "cells": 312, "candidates": 56}
+{"round": 5, "slot": 3, "id": "B04_scale_equality_only_coupler", "arm": "P6", "ns": 596546500, "status": "PASS", "degree": 6, "cells": 312, "candidates": 56}
+{"round": 5, "slot": 4, "id": "B04_scale_equality_only_coupler", "arm": "whole", "ns": 303292600, "status": "UNKNOWN", "visited": 336}
+{"round": 5, "slot": 5, "id": "B04_scale_equality_only_coupler", "arm": "O6", "ns": 609082000, "status": "PASS", "degree": 6, "cells": 128, "candidates": 56}
+{"round": 5, "slot": 0, "id": "A01-fixed", "arm": "D6", "ns": 901079900, "status": "REJECT", "witness": [-1, 1, "vertex", ["9062529/20000", "3417/80", "2800197/10000", "277497/1000"], ["open", "-1/4", "-1/19"]], "degree": 6, "cells": 318, "candidates": 35}
+{"round": 5, "slot": 1, "id": "A01-fixed", "arm": "P6", "ns": 602702100, "status": "REJECT", "witness": [-1, 1, "vertex", ["9062529/20000", "3417/80", "2800197/10000", "277497/1000"], ["open", "-1/4", "-1/19"]], "degree": 6, "cells": 229, "candidates": 24}
+{"round": 5, "slot": 2, "id": "A01-fixed", "arm": "D8", "ns": 1349695900, "status": "REJECT", "witness": [-1, 1, "vertex", ["9062529/20000", "3417/80", "2800197/10000", "277497/1000"], ["open", "-1/4", "-1/19"]], "degree": 8, "cells": 318, "candidates": 35}
+{"round": 5, "slot": 3, "id": "A01-fixed", "arm": "O6", "ns": 602161000, "status": "REJECT", "witness": [-1, 1, "vertex", ["9062529/20000", "3417/80", "2800197/10000", "277497/1000"], ["open", "-1/4", "-1/19"]], "degree": 6, "cells": 103, "candidates": 24}
+{"round": 5, "slot": 4, "id": "A01-fixed", "arm": "D12", "ns": 2011817700, "status": "REJECT", "witness": [-1, 1, "vertex", ["9062529/20000", "3417/80", "2800197/10000", "277497/1000"], ["open", "-1/4", "-1/19"]], "degree": 12, "cells": 318, "candidates": 35}
+{"round": 5, "slot": 5, "id": "A01-fixed", "arm": "whole", "ns": 9534000, "status": "REJECT", "visited": 0}
+{"round": 5, "slot": 0, "id": "A17-fixed", "arm": "P6", "ns": 910928200, "status": "PASS", "degree": 6, "cells": 418, "candidates": 38}
+{"round": 5, "slot": 1, "id": "A17-fixed", "arm": "O6", "ns": 908414100, "status": "PASS", "degree": 6, "cells": 190, "candidates": 38}
+{"round": 5, "slot": 2, "id": "A17-fixed", "arm": "D6", "ns": 1415316400, "status": "PASS", "degree": 6, "cells": 628, "candidates": 56}
+{"round": 5, "slot": 3, "id": "A17-fixed", "arm": "whole", "ns": 100870800, "status": "PASS", "visited": 82}
+{"round": 5, "slot": 4, "id": "A17-fixed", "arm": "D8", "ns": 2077372400, "status": "PASS", "degree": 8, "cells": 628, "candidates": 56}
+{"round": 5, "slot": 5, "id": "A17-fixed", "arm": "D12", "ns": 3265208200, "status": "PASS", "degree": 12, "cells": 628, "candidates": 56}
